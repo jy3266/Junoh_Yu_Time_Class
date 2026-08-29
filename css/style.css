@@ -53,8 +53,8 @@ html[data-lang="ko"] [lang="en"]{display:none !important}
 
 /* ---- Nav ---- */
 .mainnav{border-bottom:1px solid var(--border);background:var(--surface)}
-.mainnav ul{width:var(--wrap);margin-inline:auto;list-style:none;display:flex;flex-wrap:wrap;
-  gap:.15rem 1.25rem;padding:.6rem 0;margin:0}
+.mainnav ul{width:var(--wrap);max-width:none;margin:0 auto;list-style:none;display:flex;
+  flex-wrap:wrap;gap:.15rem 1.25rem;padding:.6rem 0}
 .mainnav a{font-size:.82rem;color:var(--ink-soft);text-decoration:none;padding:.15rem 0;
   border-bottom:2px solid transparent;display:inline-block}
 .mainnav a:hover{color:var(--accent)}
@@ -154,6 +154,13 @@ th{font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;text-transform:u
 .notice{border-left:3px solid var(--accent);background:var(--accent-soft);
   padding:.9rem 1.1rem;border-radius:0 8px 8px 0;margin:1.5rem 0;font-size:.9rem}
 .notice p:last-child{margin:0}
+
+/* ---- Korean typography ----
+   The small mono labels are letter-spaced for Latin caps; on Hangul that
+   reads as gappy, so drop the spacing and use the sans stack instead. */
+html[data-lang="ko"] :is(.week dt,.toc h2){
+  font-family:var(--sans);letter-spacing:0;text-transform:none;font-size:.76rem}
+html[data-lang="ko"] .filelink{font-family:var(--sans);letter-spacing:0}
 
 /* ---- Footer ---- */
 footer{border-top:1px solid var(--border);background:var(--surface);padding:2.5rem 0;margin-top:4rem}
