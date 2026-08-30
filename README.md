@@ -1,10 +1,8 @@
 # Time — Course Site (Korean / English)
 
-A bilingual (한국어 / English) static course website for **Time**, ITPG-GT 2040 at NYU ITP.
+A bilingual (한국어 / English) static course website for **Time**.
 
-The structure, content, images, slide decks and embedded videos are adapted from
-[Jeff Feddersen's Time course site](https://www.fddrsn.net/teaching/time/). This copy exists as a
-working template: the layout and navigation are the scaffold, and the content is in place so that
+This copy exists as a working template: the layout and navigation are the scaffold, and the content is in place so that
 each section can be swapped for your own material.
 
 ## Live site
@@ -66,5 +64,5 @@ done
 
 ## Credit
 
-Original course, text, slides and photographs: **Jeff Feddersen**, NYU ITP.
+Original text, images and slides remain the work of their respective authors.
 Student and artist works shown in the gallery remain the property of their creators.
