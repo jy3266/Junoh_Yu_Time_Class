@@ -34,7 +34,6 @@ A light/dark theme toggle works the same way, via `data-theme`.
 | `ideas-scale.html` | Where are we? When are we? |
 | `resources.html` | Annotated bibliography, video and podcasts, hardware and software notes |
 | `gallery.html` | Student work and pieces by other artists |
-| `exhibit.html` | COMPLICATIONS at the Horological Society of New York |
 
 ## Layout
 
