@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Time — Workshop Syllabus</title>
+<meta name="description" content="Syllabus for the Unreal-based immersive content workshop: three acts, sixteen weeks, tools, grading and studio policy.">
+<link rel="stylesheet" href="css/style.css?v=3">
+<script src="js/site.js?v=3"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">Time</a>
+    <div class="controls">
+      <div class="langset" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
+      </div>
+      <button type="button" class="btn themetoggle">Theme</button>
+    </div>
+  </div>
+</header>
+
+<nav class="mainnav" aria-label="Main">
+  <ul>
+    <li><a href="index.html"><span lang="en">Home</span><span lang="ko">홈</span></a></li>
+    <li class="navgroup">
+      <button type="button" class="navgroup-btn" aria-expanded="false"><span lang="en">Unreal Workshop</span><span lang="ko">언리얼 기반 실감 콘텐츠 제작 워크숍</span></button>
+      <ul class="submenu">
+        <li><a href="workshop-syllabus.html"><span lang="en">Workshop Syllabus</span><span lang="ko">워크숍 실러버스</span></a></li>
+        <li><a href="workshop-assignments.html"><span lang="en">Workshop Assignments</span><span lang="ko">워크숍 과제</span></a></li>
+        <li><a href="workshop-references.html"><span lang="en">Reference Works</span><span lang="ko">레퍼런스 작품</span></a></li>
+      </ul>
+    </li>
+    <li class="navgroup">
+      <button type="button" class="navgroup-btn" aria-expanded="false"><span lang="en">Time</span><span lang="ko">시간</span></button>
+      <ul class="submenu">
+        <li><a href="syllabus.html"><span lang="en">Syllabus</span><span lang="ko">실러버스</span></a></li>
+        <li><a href="assignments.html"><span lang="en">Assignments</span><span lang="ko">과제</span></a></li>
+      </ul>
+    </li>
+    <li><a href="ideas.html"><span lang="en">Ideas</span><span lang="ko">아이디어</span></a></li>
+    <li><a href="resources.html"><span lang="en">Resources</span><span lang="ko">자료실</span></a></li>
+    <li><a href="gallery.html"><span lang="en">Gallery</span><span lang="ko">갤러리</span></a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <div class="hero">
+    <div class="course-code">FTM4030</div>
+    <h1><span lang="en">Unreal Immersive Content Workshop</span><span lang="ko">언리얼 기반 실감 콘텐츠 제작 워크숍</span></h1>
+    <p class="meta"><span lang="en">Fall 2026 · 16 weeks · Instructor: Junoh Yu</span><span lang="ko">2026학년도 2학기 · 16주 · 담당교수 유준오</span></p>
+    <p class="lede">
+      <span lang="en">A studio workshop that takes <em>time</em> as its raw material and strings AI collaboration, physical computing, real-time media and Unreal Engine into a single production pipeline.</span>
+      <span lang="ko">시간(Time)을 재료로 삼아, AI 협업 도구와 피지컬 컴퓨팅, 실시간 미디어, 그리고 언리얼 엔진을 하나의 제작 파이프라인으로 잇는 스튜디오형 워크숍입니다.</span>
+    </p>
+  </div>
+
+  <nav class="toc" aria-label="Table of contents">
+    <h2><span lang="en">Table of Contents</span><span lang="ko">목차</span></h2>
+    <ul>
+      <li><a href="#overview"><span lang="en">Course Overview</span><span lang="ko">과목 개요</span></a></li>
+      <li><a href="#conversation"><span lang="en">The Central Activity: Conversation</span><span lang="ko">가장 중요한 활동: 대화</span></a></li>
+      <li><a href="#objectives"><span lang="en">Learning Objectives</span><span lang="ko">수업 목표</span></a></li>
+      <li><a href="#acts"><span lang="en">Three Acts</span><span lang="ko">학기 구조 — 세 개의 Act</span></a></li>
+      <li><a href="#assignments"><span lang="en">Assignments</span><span lang="ko">과제</span></a></li>
+      <li><a href="#readings"><span lang="en">Text &amp; Readings</span><span lang="ko">교재와 읽기 자료</span></a></li>
+      <li><a href="#schedule"><span lang="en">Weekly Schedule</span><span lang="ko">주차별 일정</span></a></li>
+      <li><a href="#grading"><span lang="en">Grading</span><span lang="ko">평가 요소</span></a></li>
+      <li><a href="#policies"><span lang="en">Studio Policy</span><span lang="ko">수업 운영 안내</span></a></li>
+      <li><a href="#tools"><span lang="en">Tools &amp; Installation</span><span lang="ko">도구와 설치 안내</span></a></li>
+    </ul>
+  </nav>
+
+  <section id="overview">
+    <h2><span lang="en">Course Overview</span><span lang="ko">과목 개요</span></h2>
+    <div lang="en">
+      <p>This workshop treats <em>time</em> as a material. Not time as a unit that gets measured, but time as something experienced through sensation, memory and rhythm. Over the semester you translate your own idea of time first into a <strong>device</strong>, then into a <strong>space</strong>.</p>
+      <p>The pipeline runs through four kinds of tool: AI collaboration tools (Claude CLI · API · MCP), physical computing (Arduino, Fusion 360), real-time media (TouchDesigner, MadMapper), and Unreal Engine. None of them is the subject of the class on its own — the subject is what happens when a single idea has to survive the trip through all four.</p>
+      <p>The workshop is built on the <a href="syllabus.html">Time</a> course, and borrows its vocabulary throughout: chronos and kairos, oscillators and escapements, gear ratios, dial design, easing curves. Where a week has a counterpart in that course, the schedule below links to it.</p>
+    </div>
+    <div lang="ko">
+      <p>이 워크숍은 <em>시간</em>을 재료로 다룹니다. 측정되는 단위로서의 시간이 아니라, 감각·기억·리듬으로 경험되는 재료로서의 시간입니다. 한 학기 동안 여러분은 자신만의 시간 개념을 먼저 <strong>장치(Device)</strong>로, 그다음 <strong>공간(Space)</strong>으로 번역합니다.</p>
+      <p>파이프라인은 네 종류의 도구를 통과합니다. AI 협업 도구(Claude CLI · API · MCP), 피지컬 컴퓨팅(Arduino, Fusion 360), 실시간 미디어(TouchDesigner, MadMapper), 그리고 언리얼 엔진(Unreal Engine)입니다. 어느 하나가 그 자체로 수업의 주제인 것은 아닙니다. 주제는 하나의 개념이 이 네 단계를 모두 통과하고도 살아남을 때 무슨 일이 벌어지는가입니다.</p>
+      <p>이 워크숍은 <a href="syllabus.html">시간(Time)</a> 수업을 바탕으로 만들어졌으며, 그 수업의 어휘를 계속 빌려 씁니다. 크로노스와 카이로스, 진동자와 탈진기, 기어비, 문자판 디자인, 이징 곡선 같은 것들입니다. 대응하는 내용이 있는 주차에는 아래 일정에서 해당 페이지로 링크를 걸어 두었습니다.</p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <h3><span lang="en">Time as material</span><span lang="ko">시간을 재료로</span></h3>
+        <p><span lang="en">Treat time not as a measured unit but as something felt, and define your own idea of it in a single sentence.</span><span lang="ko">시간을 "측정되는 단위"가 아니라 감각·기억·리듬으로 경험되는 재료로 다루고, 자신만의 시간 개념을 한 문장으로 정의합니다.</span></p>
+      </div>
+      <div class="card">
+        <h3><span lang="en">Idea → Device</span><span lang="ko">개념 → 장치(Device)</span></h3>
+        <p><span lang="en">With Arduino and Fusion 360, build a physical mechanism that controls speed, repetition, delay and interruption.</span><span lang="ko">Arduino와 Fusion 360으로 속도·반복·지연·멈춤을 제어하는 물리 장치를 설계·제작합니다.</span></p>
+      </div>
+      <div class="card">
+        <h3><span lang="en">Device → Space</span><span lang="ko">장치 → 공간(Space)</span></h3>
+        <p><span lang="en">Use TouchDesigner as the hub that carries sensor data into real-time media and into Unreal Engine.</span><span lang="ko">TouchDesigner를 허브로 삼아 센서 데이터를 실시간 미디어와 언리얼 엔진으로 전송해 반응하는 공간을 만듭니다.</span></p>
+      </div>
+      <div class="card">
+        <h3><span lang="en">An exhibit, not a demo</span><span lang="ko">데모가 아닌 전시</span></h3>
+        <p><span lang="en">The final work has to hold up as an installation: circulation, signage, fail-safes, documentation.</span><span lang="ko">최종 결과물은 동선·안내·안정성·기록·문서화까지 갖춘 전시/설치 가능한 운영 형태로 완성합니다.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="conversation">
+    <h2><span lang="en">The Central Activity: Conversation</span><span lang="ko">가장 중요한 활동: 대화</span></h2>
+    <div class="notice">
+      <p lang="en"><strong>The most important activity in this class is conversation.</strong> While the AI generates, builds and renders, waiting time is unavoidable. We use the time in between as critique time — asking after each other's concepts and sharpening them. Technology makes us wait; conversation turns that waiting into work.</p>
+      <p lang="ko"><strong>이 수업에서 가장 중요한 활동은 "대화"입니다.</strong> AI가 생성·빌드·렌더링을 수행하는 동안에는 필연적으로 기다리는 시간이 발생합니다. 우리는 그 사이사이의 시간을 서로의 개념을 묻고 다듬는 크리틱의 시간으로 사용합니다. 기술은 우리를 기다리게 하고, 대화는 그 기다림을 작업으로 바꿉니다.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <h3><span lang="en">Waiting time is not break time</span><span lang="ko">대기 시간은 휴식 시간이 아닙니다</span></h3>
+        <p><span lang="en">While a generation, build or render is running, hold a critique inside your team or between teams. Participation here counts toward the coursework grade.</span><span lang="ko">AI 생성·빌드·렌더링 대기 중에는 반드시 팀 내 또는 팀 간 크리틱을 진행합니다. 이 참여도는 "평소학습" 항목으로 평가에 반영됩니다.</span></p>
+      </div>
+      <div class="card">
+        <h3><span lang="en">Explain it, then defend it</span><span lang="ko">말로 설명하고 방어하기</span></h3>
+        <p><span lang="en">Turning every week's waiting time into critique builds the ability to state your concept out loud and defend it. That is the seventh objective of this course.</span><span lang="ko">매 수업의 대기 시간을 크리틱과 대화로 전환하여, 자신의 개념을 말로 설명하고 방어하는 능력을 기르는 것이 이 수업의 일곱 번째 목표입니다.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="objectives">
+    <h2><span lang="en">Learning Objectives</span><span lang="ko">수업 목표</span></h2>
+    <p lang="en">What you will be able to do by the end of the semester.</p>
+    <p lang="ko">학기 말에 여러분이 할 수 있게 되는 것들입니다.</p>
+    <ol lang="en">
+      <li>Understand time not as a clock unit but as artistic, philosophical and technical material, and define your own idea of time in one sentence.</li>
+      <li>Build AI collaboration tools (Claude CLI, API, MCP, subagents, skills) into a production pipeline, and run the work through a design document (PRD) and staged prompting rather than improvised prompts.</li>
+      <li>Design and build a physical device with Arduino and Fusion 360 that controls the speed, repetition, delay and interruption of time.</li>
+      <li>Use TouchDesigner as the hub, and implement the plumbing that carries sensor data to real-time media and to Unreal Engine.</li>
+      <li>Build a real-time space in Unreal Engine, using level design and Blueprints, that responds to audience input — hand tracking included.</li>
+      <li>Take the final result past "demo" and into a form that could actually be installed: circulation, signage, stability, records, documentation.</li>
+      <li>Turn each week's waiting time into critique and conversation, building the ability to explain and defend your concept out loud.</li>
+    </ol>
+    <ol lang="ko">
+      <li>시간을 단순한 시계적 단위가 아니라 예술적·철학적·기술적 재료로 이해하고, 자신만의 시간 개념을 한 문장으로 정의한다.</li>
+      <li>AI 협업 도구(Claude CLI, API, MCP, 서브에이전트, 스킬)를 제작 파이프라인으로 구축하고, 즉흥적 프롬프팅이 아니라 설계 문서(PRD)와 단계별 프롬프팅으로 작업을 운영한다.</li>
+      <li>Arduino와 Fusion 360으로 시간의 속도·반복·지연·멈춤을 제어하는 물리 장치를 설계·제작한다.</li>
+      <li>TouchDesigner를 허브로 삼아 센서 데이터를 실시간 미디어와 언리얼 엔진으로 전송하는 연동 구조를 구현한다.</li>
+      <li>언리얼 엔진의 레벨 디자인과 블루프린트로 관객 입력(핸드 트래킹 포함)에 반응하는 실시간 공간을 제작한다.</li>
+      <li>최종 결과물은 "데모"가 아닌 전시/설치 가능한 운영 형태(동선, 안내, 안정성, 기록, 문서화)까지 포함한다.</li>
+      <li>매 수업의 대기 시간을 크리틱과 대화로 전환하여, 자신의 개념을 말로 설명하고 방어하는 능력을 기른다.</li>
+    </ol>
+  </section>
+
+  <section id="acts">
+    <h2><span lang="en">Three Acts</span><span lang="ko">학기 구조 — 세 개의 Act</span></h2>
+    <p lang="en">The semester expands in one direction: declare a concept, bring it down into a physical device, then open it out into an immersive space.</p>
+    <p lang="ko">한 학기는 한 방향으로 확장됩니다. 개념 선언 → 물리 장치 → 실감 공간의 순서입니다.</p>
+    <div class="cards">
+      <a class="card" href="#week-1">
+        <h3>Act 1 — <span lang="en">Time &amp; AI Collaboration</span><span lang="ko">시간과 AI 협업</span></h3>
+        <p><span lang="en">Weeks 1–4 · Aug 31 – Sept 21. Set up the AI tools as a production pipeline and a conversation partner rather than a vending machine, and declare your idea of time as a web/app prototype (Ver.1 → Ver.2).</span><span lang="ko">1–4주차 · 8/31~9/21. AI 도구를 "자동 생성기"가 아니라 대화 상대이자 제작 파이프라인으로 세우고, 각자의 "시간" 개념을 웹/앱 프로토타입(Ver.1 → Ver.2)으로 선언합니다.</span></p>
+      </a>
+      <a class="card" href="#week-8">
+        <h3>Act 2 — <span lang="en">Midterm: Time Machine</span><span lang="ko">중간: Time Machine</span></h3>
+        <p><span lang="en">Weeks 5–9 · Sept 28 – Oct 26. Bring the concept down into the physical world. Build a working time device with Arduino, Fusion 360, TouchDesigner and MadMapper, and pick up the language of exhibition on the museum visit.</span><span lang="ko">5–9주차 · 9/28~10/26. 시간 개념을 물리 세계로 내립니다. Arduino·Fusion 360·TouchDesigner·MadMapper로 작동하는 시간 장치를 만들고, 국립현대미술관 관람을 통해 전시의 언어를 획득합니다.</span></p>
+      </a>
+      <a class="card" href="#week-15">
+        <h3>Act 3 — <span lang="en">Final: Immersive Time</span><span lang="ko">기말: Immersive Time</span></h3>
+        <p><span lang="en">Weeks 10–16 · Nov 2 – Dec 14. On the stage of Unreal Engine, wire device, sensor and virtual space into one system, and finish it as immersive content that the audience's hands and body enter.</span><span lang="ko">10–16주차 · 11/2~12/14. 언리얼 엔진을 무대로 장치·센서·가상 공간을 하나의 시스템으로 연결하고, 관객의 손과 몸이 개입하는 실감 콘텐츠로 완성합니다.</span></p>
+      </a>
+    </div>
+  </section>
+
+  <section id="assignments">
+    <h2><span lang="en">Assignments</span><span lang="ko">과제</span></h2>
+    <p lang="en">There are two graded projects — a midterm and a final — plus weekly checkpoints that feed them. Full briefs are on the <a href="workshop-assignments.html">Workshop Assignments</a> page.</p>
+    <p lang="ko">평가되는 프로젝트는 중간과 기말 두 개이며, 매주의 체크포인트가 그 두 프로젝트로 흘러 들어갑니다. 상세 안내는 <a href="workshop-assignments.html">워크숍 과제</a> 페이지에 있습니다.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr>
+          <th><span lang="en">Deliverable</span><span lang="ko">제출물</span></th>
+          <th><span lang="en">Format</span><span lang="ko">형식</span></th>
+          <th><span lang="en">Due</span><span lang="ko">마감</span></th>
+        </tr></thead>
+        <tbody>
+          <tr>
+            <td><a href="workshop-assignments.html#ver1"><span lang="en">Time concept prototype Ver.1</span><span lang="ko">시간 개념 프로토타입 Ver.1</span></a></td>
+            <td><span lang="en">Individual · web or app</span><span lang="ko">개인 · 웹 또는 앱</span></td>
+            <td><span lang="en">Week 4 · Sept 21</span><span lang="ko">4주차 · 9월 21일</span></td>
+          </tr>
+          <tr>
+            <td><a href="workshop-assignments.html#ver2"><span lang="en">Time concept prototype Ver.2</span><span lang="ko">시간 개념 프로토타입 Ver.2</span></a></td>
+            <td><span lang="en">Individual · tool-linked build</span><span lang="ko">개인 · 도구 연결 확장</span></td>
+            <td><span lang="en">Week 4 · Sept 21</span><span lang="ko">4주차 · 9월 21일</span></td>
+          </tr>
+          <tr>
+            <td><a href="workshop-assignments.html#precrit"><span lang="en">Midterm pre-crit</span><span lang="ko">중간 사전 발표</span></a></td>
+            <td><span lang="en">Team · presentation</span><span lang="ko">팀 · 발표</span></td>
+            <td><span lang="en">Week 5 · Sept 28</span><span lang="ko">5주차 · 9월 28일</span></td>
+          </tr>
+          <tr>
+            <td><a href="workshop-assignments.html#midterm"><span lang="en">Midterm — Time Machine</span><span lang="ko">중간 과제 — Time Machine</span></a></td>
+            <td><span lang="en">Team · working device</span><span lang="ko">팀 · 작동 장치</span></td>
+            <td><span lang="en">Week 8 · Oct 19</span><span lang="ko">8주차 · 10월 19일</span></td>
+          </tr>
+          <tr>
+            <td><a href="workshop-assignments.html#final-precrit"><span lang="en">Final pre-crit</span><span lang="ko">기말 사전 발표</span></a></td>
+            <td><span lang="en">Team · presentation</span><span lang="ko">팀 · 발표</span></td>
+            <td><span lang="en">Week 12 · Nov 16</span><span lang="ko">12주차 · 11월 16일</span></td>
+          </tr>
+          <tr>
+            <td><a href="workshop-assignments.html#final"><span lang="en">Final — Immersive Time</span><span lang="ko">기말 과제 — Immersive Time</span></a></td>
+            <td><span lang="en">Team or individual · live installation</span><span lang="ko">팀 또는 개인 · 라이브 설치</span></td>
+            <td><span lang="en">Weeks 15–16 · Dec 7 &amp; Dec 14</span><span lang="ko">15–16주차 · 12월 7일, 12월 14일</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p lang="en">Optional warm-up studies carried over from the Time course — sundial, temporal pattern, hardware and software timekeeper, design study — are listed at the bottom of the assignments page.</p>
+    <p lang="ko">시간 수업에서 이어받은 선택 습작(해시계, 시간 패턴, 하드웨어·소프트웨어 시계, 디자인 습작)은 과제 페이지 하단에 정리해 두었습니다.</p>
+  </section>
+
+  <section id="readings">
+    <h2><span lang="en">Text &amp; Readings</span><span lang="ko">교재와 읽기 자료</span></h2>
+    <div lang="en">
+      <p>The set text is Carlo Rovelli's <em>The Order of Time</em> (2017, Penguin Books) — a short book, and the shortest route into treating time as something other than a number.</p>
+      <p>Everything else you need to read is already on this site. The <a href="ideas.html">Ideas</a> section is the reading room: six entry points into the concepts this workshop keeps reaching for. The <a href="resources.html#bibliography">annotated bibliography</a> and the <a href="resources.html#video">videos and podcasts</a> in Resources go wider. The <a href="workshop-references.html">Reference Works</a> page collects the twenty-three artworks we look at, twelve of them in the first class.</p>
+      <p>The weekly schedule below points at the specific pages that matter for each week. Read them before the week they are attached to, not after.</p>
+    </div>
+    <div lang="ko">
+      <p>교재는 카를로 로벨리의 <em>시간은 흐르지 않는다(The Order of Time)</em>(2017, Penguin Books)입니다. 짧은 책이면서, 시간을 숫자가 아닌 것으로 다루기 위한 가장 빠른 입구입니다.</p>
+      <p>그 밖에 읽어야 할 것들은 이미 이 사이트 안에 있습니다. <a href="ideas.html">아이디어</a> 섹션은 이 수업의 열람실로, 워크숍이 계속 되돌아오는 개념들로 들어가는 여섯 개의 입구입니다. 자료실의 <a href="resources.html#bibliography">주석 참고문헌</a>과 <a href="resources.html#video">영상·팟캐스트</a>는 더 넓은 범위를 다룹니다. <a href="workshop-references.html">레퍼런스 작품</a> 페이지에는 우리가 함께 보는 23점의 작품이 모여 있고, 그중 12점은 첫 수업에서 봅니다.</p>
+      <p>아래 주차별 일정에는 각 주에 필요한 페이지를 따로 짚어 두었습니다. 해당 주차가 지난 뒤가 아니라, 그 주차 전에 읽어 오세요.</p>
+    </div>
+    <div class="booklist">
+      <img loading="lazy" src="assets/2019/08/41HQuvVQWbL._SX324_BO1204203200_.jpg" alt="Book cover, The Order of Time by Carlo Rovelli">
+      <img loading="lazy" src="assets/2019/08/51ZqeZL4OFL._SX331_BO1204203200_.jpg" alt="Book cover, A Sideways Look At Time by Jay Griffiths">
+      <img loading="lazy" src="assets/2024/09/Kindred-Octavia-E-Butler.png" alt="Book cover, Kindred by Octavia E. Butler">
+    </div>
+  </section>
+
+  <section id="schedule">
+    <h2><span lang="en">Weekly Schedule</span><span lang="ko">주차별 일정</span></h2>
+    <p lang="en">Sixteen weeks. Weeks 2, 3 and 6 run online or as recorded lectures; every class is recorded on Zoom. Each week lists its theme, what we do in class, the questions to argue about, and the checkpoint due before the following week.</p>
+    <p lang="ko">16주 과정입니다. 2·3·6주차는 온라인 또는 녹화 강의로 진행하며, 모든 수업은 ZOOM 녹화로 진행됩니다. 각 주차에는 주제 모듈, 수업 중 실습, 함께 다툴 핵심 질문, 그리고 다음 주까지의 체크포인트가 적혀 있습니다.</p>
+
+    <!-- WEEK 1 -->
+    <article class="week" id="week-1">
+      <h3><span class="wk">Week 1</span> <span lang="en">Aug 31 — Orientation</span><span lang="ko">8월 31일 — 오리엔테이션</span></h3>
+      <p lang="en"><strong>Act 1 begins: time as material.</strong> "Time is not measured, it is experienced" — and the central activity of this class is conversation.</p>
+      <p lang="ko"><strong>Act 1 시작: 시간이라는 재료.</strong> "시간은 측정되는 것이 아니라 경험되는 것이다" — 그리고 이 수업의 핵심 활동은 대화입니다.</p>
+      <dl>
+        <dt><span lang="en">In class</span><span lang="ko">실습</span></dt>
+        <dd><ul>
+          <li><span lang="en">Course introduction (syllabus &amp; deck) and instructor introduction</span><span lang="ko">수업 소개(수업계획서 &amp; 프레젠테이션) 및 교수 소개</span></li>
+          <li><span lang="en">The subject: time — sharing the course website and how work gets archived</span><span lang="ko">주제: 시간 / 수업 웹사이트 공유 및 결과물 아카이브 방식 안내</span></li>
+          <li><span lang="en">Attendance and student introductions</span><span lang="ko">출석 체크 &amp; 학생 자기소개</span></li>
+          <li><span lang="en">Survey → team matching (teams of three)</span><span lang="ko">설문 조사 → 팀 매칭 (3인 1팀)</span></li>
+          <li><span lang="en">AI cost notice: one Claude account shared per team of three</span><span lang="ko">AI 사용 비용 안내: Claude 계정은 3인 1팀 기준 공동 사용(팀당 최대 3인)</span></li>
+          <li><span lang="en">Looking at the twelve core <a href="workshop-references.html#core">reference works</a> together</span><span lang="ko">핵심 <a href="workshop-references.html#core">레퍼런스 작품 12선</a> 함께 보기</span></li>
+        </ul></dd>
+        <dt><span lang="en">Questions</span><span lang="ko">핵심 질문</span></dt>
+        <dd><ul>
+          <li><span lang="en">In what shape and rhythm does time exist for me?</span><span lang="ko">나에게 시간은 어떤 형태와 리듬으로 존재하는가?</span></li>
+          <li><span lang="en">What will we fill the "empty time" with while the AI generates?</span><span lang="ko">AI가 생성하는 동안의 "빈 시간"을 우리는 무엇으로 채울 것인가?</span></li>
+        </ul></dd>
+        <dt><span lang="en">Checkpoint</span><span lang="ko">체크포인트</span></dt>
+        <dd><span lang="en">Teams fixed · 3 keywords for the time concept you are drawn to · 5 references</span><span lang="ko">팀 구성 확정 + 관심 시간 개념 키워드 3개 + 레퍼런스 5개</span></dd>
+        <dt><span lang="en">From the Time class</span><span lang="ko">시간 수업에서</span></dt>
+        <dd><span lang="en">The chronos / kairos distinction from <a href="syllabus.html#week-1">Week 1, Gnomon</a>: which chronological patterns do you feel most directly, and which kairological ones? Bring one to your introduction — the moment time felt strangest to you.</span><span lang="ko">시간 수업 <a href="syllabus.html#week-1">1주차 그노몬</a>의 크로노스/카이로스 구분: 여러분이 가장 직접적으로 느끼는 크로노스적 패턴은 무엇이고, 카이로스적인 것은 무엇인가요? 자기소개 때 하나를 가져오세요 — "나에게 시간이 가장 이상하게 느껴졌던 순간".</span></dd>
+      </dl>
+    </article>
+
+    <!-- WEEK 2 -->
+    <article class="week" id="week-2">
+      <h3><span class="wk">Week 2</span> <span lang="en">Sept 7 · online — Claude, Basics</span><span lang="ko">9월 7일 · 온라인 — Claude 활용 강의 (기초)</span></h3>
+      <p lang="en"><strong>Theme:</strong> setting the AI up as a production pipeline rather than a generator.</p>
+      <p lang="ko"><strong>주제 모듈:</strong> AI를 "자동 생성기"가 아니라 제작 파이프라인으로 세우기.</p>
+      <dl>
+        <dt><span lang="en">In class</span><span lang="ko">실습</span></dt>
+        <dd><ul>
+          <li><span lang="en">Using the chat interface → build a time-and-weather web page → download the HTML</span><span lang="ko">온라인(chat) 활용 → 시간 및 날씨 웹 브라우저 만들기 → HTML 다운로드</span></li>
+          <li><span lang="en">Create and set up a GitHub account → publish that HTML</span><span lang="ko">GitHub 계정 생성 및 설정 → 위 과정에서 받은 HTML 퍼블리싱</span></li>
+          <li><span lang="en">Installing Claude CLI, and how to work through the errors</span><span lang="ko">Claude CLI 설치 및 오류 해결 방법</span></li>
+          <li><span lang="en">Building a text-recognition app</span><span lang="ko">글자 인식 앱 생성</span></li>
+          <li><span lang="en">Prompt design → writing a PRD and prompting in stages</span><span lang="ko">프롬프트 설계 → PRD 작성 및 단계별 프롬프팅</span></li>
+          <li><span lang="en">Writing and revising CLAUDE.md (/init → /memory)</span><span lang="ko">CLAUDE.md 생성 및 수정 (/init → /memory)</span></li>
+          <li><span lang="en">Creating your own custom commands</span><span lang="ko">개인화된 명령어(커스텀 커맨드) 생성</span></li>
+        </ul></dd>
+        <dt><span lang="en">Questions</span><span lang="ko">핵심 질문</span></dt>
+        <dd><ul>
+          <li><span lang="en">Does good work come from a good prompt, or from a good design document?</span><span lang="ko">좋은 결과물은 좋은 프롬프트에서 오는가, 좋은 설계 문서에서 오는가?</span></li>
+          <li><span lang="en">What changes once my working rules are fixed in a document?</span><span lang="ko">내 작업 규칙을 문서로 고정하면 무엇이 달라지는가?</span></li>
+        </ul></dd>
+        <dt><span lang="en">Checkpoint</span><span lang="ko">체크포인트</span></dt>
+        <dd><span lang="en">A published GitHub Pages URL · one CLAUDE.md</span><span lang="ko">GitHub Pages 퍼블리싱 URL + CLAUDE.md 1부</span></dd>
+        <dt><span lang="en">Assignment</span><span lang="ko">과제</span></dt>
+        <dd><span lang="en">Write the one question — the "?" — that states your own idea of time, then build it as a website or app. <a href="workshop-assignments.html#ver1">Ver.1</a>.</span><span lang="ko">각자만의 "시간" 개념을 설명할 수 있는 "?"를 만들고, 이를 웹사이트 또는 앱으로 구현하세요. <a href="workshop-assignments.html#ver1">Ver.1</a>.</span></dd>
+        <dt><span lang="en">From the Time class</span><span lang="ko">시간 수업에서</span></dt>
+        <dd><span lang="en">The <a href="assignments.html#software">software timekeeper</a> brief: represent at least two distinct rates of change in code. Two reference works sit directly on this assignment — <a href="workshop-references.html#ref-clock">The Clock</a> and <a href="workshop-references.html#ref-wilderness">The Wilderness Downtown</a>.</span><span lang="ko">시간 수업의 <a href="assignments.html#software">소프트웨어 시계</a> 과제: 서로 구별되는 변화 속도를 최소 두 가지 표현하기. 이 과제에 바로 맞닿은 레퍼런스가 둘 있습니다 — <a href="workshop-references.html#ref-clock">The Clock</a>과 <a href="workshop-references.html#ref-wilderness">The Wilderness Downtown</a>.</span></dd>
+      </dl>
+    </article>
+
+    <!-- WEEK 3 -->
+    <article class="week" id="week-3">
+      <h3><span class="wk">Week 3</span> <span lang="en">Sept 14 · online — Claude, Building Out</span><span lang="ko">9월 14일 · 온라인 — Claude 활용 강의 (기본)</span></h3>
+      <p lang="en"><strong>Theme:</strong> connect the tools and the scale of the work changes.</p>
+      <p lang="ko"><strong>주제 모듈:</strong> 도구를 연결하면 작업의 규모가 바뀐다.</p>
+      <dl>
+        <dt><span lang="en">In class</span><span lang="ko">실습</span></dt>
+        <dd><ul>
+          <li><span lang="en">The API — what it is and how to use it</span><span lang="ko">API 설명 및 활용</span></li>
+          <li><span lang="en">OpenRouter — what it is and how to use it</span><span lang="ko">OpenRouter 설명 및 활용</span></li>
+          <li><span lang="en">Composing subagents and planning how they collaborate</span><span lang="ko">서브에이전트 구성 및 협업 기획</span></li>
+          <li><span lang="en">MCP — what it is and how to use it</span><span lang="ko">MCP 설명 및 활용</span></li>
+          <li><span lang="en">Understanding and installing skills</span><span lang="ko">스킬(Skill) 이해 및 설치</span></li>
+        </ul></dd>
+        <dt><span lang="en">Questions</span><span lang="ko">핵심 질문</span></dt>
+        <dd><ul>
+          <li><span lang="en">Which work does a person do, and which do you hand to an agent?</span><span lang="ko">어떤 작업을 사람이 하고, 어떤 작업을 에이전트에게 위임할 것인가?</span></li>
+          <li><span lang="en">As the automation grows, where is my judgement still located?</span><span lang="ko">자동화가 늘어날수록 나의 "판단"은 어디에 남는가?</span></li>
+        </ul></dd>
+        <dt><span lang="en">Checkpoint</span><span lang="ko">체크포인트</span></dt>
+        <dd><span lang="en">A one-page subagent / MCP diagram · a run log</span><span lang="ko">서브에이전트/MCP 구성도 1p + 실행 로그</span></dd>
+        <dt><span lang="en">Assignment</span><span lang="ko">과제</span></dt>
+        <dd><span lang="en"><a href="workshop-assignments.html#ver2">Ver.2</a> — push past the limits you hit in Ver.1 by connecting tools.</span><span lang="ko"><a href="workshop-assignments.html#ver2">Ver.2</a> — Ver.1의 한계를 도구 연결로 확장하세요.</span></dd>
+        <dt><span lang="en">From the Time class</span><span lang="ko">시간 수업에서</span></dt>
+        <dd><span lang="en">The <a href="resources.html#software-tools">software tools</a> and time-data libraries in Resources — many of them are worth wrapping in an MCP server rather than calling by hand.</span><span lang="ko">자료실의 <a href="resources.html#software-tools">소프트웨어 도구</a>와 시간 데이터 라이브러리 — 상당수는 손으로 호출하기보다 MCP 서버로 감싸 둘 만합니다.</span></dd>
+      </dl>
+    </article>
+
+    <!-- WEEK 4 -->
+    <article class="week" id="week-4">
+      <h3><span class="wk">Week 4</span> <span lang="en">Sept 21 — Mini Project Share + Arduino Basics</span><span lang="ko">9월 21일 — Mini Project 공유 + Arduino 기초</span></h3>
+      <p lang="en"><strong>Theme:</strong> bringing the idea down off the screen and into the physical world.</p>
+      <p lang="ko"><strong>주제 모듈:</strong> 개념을 화면에서 물리 세계로 내리기.</p>
+      <dl>
+        <dt><span lang="en">In class</span><span lang="ko">실습</span></dt>
+        <dd><ul>
+          <li><span lang="en">Sharing and presenting the mini project built over the past 7 / 14 days (Ver.1 / Ver.2)</span><span lang="ko">7일·14일간 만든 내용(Ver.1 / Ver.2) "mini project" 공유 및 발표</span></li>
+          <li><span lang="en">Arduino from the ground up: board layout, digital and analog input, LEDs, buttons, potentiometers, how sensor input works</span><span lang="ko">Arduino 기초 &amp; 기본 설명: 보드 구조, 디지털/아날로그 입력, LED, 버튼, 가변저항, 센서 입력 원리</span></li>
+        </ul></dd>
+        <dt><span lang="en">Questions</span><span lang="ko">핵심 질문</span></dt>
+        <dd><ul>
+          <li><span lang="en">What is different about time on a screen and time held in the hand?</span><span lang="ko">화면 안의 시간과 손에 쥔 시간은 무엇이 다른가?</span></li>
+          <li><span lang="en">How does a change in the physical world become a digital signal?</span><span lang="ko">물리 세계의 변화는 어떻게 디지털 신호가 되는가?</span></li>
+        </ul></dd>
+        <dt><span lang="en">Checkpoint</span><span lang="ko">체크포인트</span></dt>
+        <dd><span lang="en">A 10-second video of sensor input · 5 lines describing the value range</span><span lang="ko">센서 입력 영상 10초 + 값 범위 설명 5줄</span></dd>
+        <dt><span lang="en">From the Time class</span><span lang="ko">시간 수업에서</span></dt>
+        <dd><span lang="en">The <a href="assignments.html#hardware">hardware timekeeper</a> brief — make a tangible object that shows time, and give it a personality. Is it shy? Devious? Assertive? Mendacious? Component notes for RTCs, quartz movements and steppers are in <a href="resources.html#hardware">Resources</a>.</span><span lang="ko">시간 수업의 <a href="assignments.html#hardware">하드웨어 시계</a> 과제 — 시간을 보여 주는, 손에 잡히는 사물을 만들고 그 사물에 성격을 부여하기. 수줍은가요? 교활한가요? 단호한가요? 거짓말쟁이인가요? RTC·쿼츠 무브먼트·스테퍼 모터 부품 정보는 <a href="resources.html#hardware">자료실</a>에 있습니다.</span></dd>
+      </dl>
+    </article>
+
+    <!-- WEEK 5 -->
+    <article class="week" id="week-5">
+      <h3><span class="wk">Week 5</span> <span lang="en">Sept 28 — Midterm Pre-crit</span><span lang="ko">9월 28일 — 중간 사전 발표 (Pre-crit)</span></h3>
+      <p lang="en"><strong>Theme:</strong> turning a concept into a plan you can explain.</p>
+      <p lang="ko"><strong>주제 모듈:</strong> 개념을 "설명 가능한 계획"으로 만들기.</p>
+      <dl>
+        <dt><span lang="en">In class</span><span lang="ko">실습</span></dt>
+        <dd><span lang="en">Each team presents its project concept, technical structure, the equipment it needs and the audience experience it intends. Direction is then settled through instructor and peer feedback.</span><span lang="ko">팀별 프로젝트 개념, 기술 구조, 사용 장비, 관객 경험 사전 발표 / 교수 및 동료 피드백을 통한 프로젝트 방향 정리.</span></dd>
+        <dt><span lang="en">Questions</span><span lang="ko">핵심 질문</span></dt>
+        <dd><ul>
+          <li><span lang="en">What experience of time is our work trying to make?</span><span lang="ko">우리의 작품은 어떤 시간 경험을 만들고자 하는가?</span></li>
+          <li><span lang="en">In the current plan, what is the minimum that absolutely has to work (MVP)?</span><span lang="ko">지금 계획에서 반드시 작동해야 하는 최소 기능(MVP)은 무엇인가?</span></li>
+        </ul></dd>
+        <dt><span lang="en">Checkpoint</span><span lang="ko">체크포인트</span></dt>
+        <dd><span lang="en">Team presentation deck. Every deck goes up to Google Drive by 6 PM the evening before.</span><span lang="ko">팀별 발표 자료. 모든 발표 자료는 전날 저녁 6시까지 구글 드라이브에 업로드합니다.</span></dd>
+        <dt><span lang="en">From the Time class</span><span lang="ko">시간 수업에서</span></dt>
+        <dd><span lang="en">The <a href="assignments.html#design">design study</a>: find a clock or watch that speaks to you, study its proportions, palette and materials, recreate it — then design a custom complication for it. <a href="ideas-craft.html#complications">Complications</a> in Ideas is the reference.</span><span lang="ko">시간 수업의 <a href="assignments.html#design">디자인 습작</a>: 마음을 끄는 시계를 하나 찾아 비례·색·재질을 관찰하고 재현한 뒤, 그 시계를 위한 나만의 컴플리케이션을 디자인하기. 참고는 아이디어의 <a href="ideas-craft.html#complications">컴플리케이션</a> 항목입니다.</span></dd>
+      </dl>
+    </article>
+
+    <!-- WEEK 6 -->
+    <article class="week" id="week-6">
+      <h3><span class="wk">Week 6</span> <span lang="en">Oct 5 · recorded — MadMapper</span><span lang="ko">10월 5일 · 녹화 — MadMapper</span></h3>
+      <p lang="en"><strong>Theme:</strong> light and surface — laying an image onto a space.</p>
+      <p lang="ko"><strong>주제 모듈:</strong> 빛과 표면 — 영상을 공간에 입히기.</p>
+      <dl>
+        <dt><span lang="en">In class</span><span lang="ko">실습</span></dt>
+        <dd><span lang="en">The recorded MadMapper lecture is shared, then worked through individually: projection-mapping basics, surfaces and masks, cue structure.</span><span lang="ko">MadMapper 녹화 강의 공유 및 개별 실습 (프로젝션 매핑 기초, 표면/마스크/큐 구성).</span></dd>
+        <dt><span lang="en">Questions</span><span lang="ko">핵심 질문</span></dt>
+        <dd><ul>
+          <li><span lang="en">What does an image become when it is laid on an object rather than a screen?</span><span lang="ko">스크린이 아닌 사물 위에 놓일 때 영상은 무엇이 되는가?</span></li>
+          <li><span lang="en">Which surface of our device can time be projected onto?</span><span lang="ko">우리 장치의 어떤 표면이 "시간"을 비출 수 있는가?</span></li>
+        </ul></dd>
+        <dt><span lang="en">Checkpoint</span><span lang="ko">체크포인트</span></dt>
+        <dd><span lang="en">One screenshot of a mapping test · 3 lines on how it applies to the project</span><span lang="ko">매핑 테스트 캡처 1장 + 프로젝트 적용 계획 3줄</span></dd>
+        <dt><span lang="en">From the Time class</span><span lang="ko">시간 수업에서</span></dt>
+        <dd><span lang="en"><a href="ideas-craft.html#dial">Dial design</a> — the projected surface is a dial, and every question about legibility, hierarchy and contrast on a watch face applies to it.</span><span lang="ko">아이디어의 <a href="ideas-craft.html#dial">문자판 디자인</a> — 투사되는 표면도 하나의 문자판입니다. 가독성·위계·대비에 관한 시계 문자판의 질문이 그대로 적용됩니다.</span></dd>
+        <dt><span lang="en">References</span><span lang="ko">레퍼런스</span></dt>
+        <dd><span lang="en"><a href="workshop-references.html#ref-testpattern">test pattern</a>, <a href="workshop-references.html#ref-lightbarrier">Light Barrier Third Edition</a>, <a href="workshop-references.html#ref-box">BOX</a></span><span lang="ko"><a href="workshop-references.html#ref-testpattern">test pattern</a>, <a href="workshop-references.html#ref-lightbarrier">Light Barrier Third Edition</a>, <a href="workshop-references.html#ref-box">BOX</a></span></dd>
+      </dl>
+    </article>
+
+    <!-- WEEK 7 -->
+    <article class="week" id="week-7">
+      <h3><span class="wk">Week 7</span> <span lang="en">Oct 12 — Fusion 360 + TouchDesigner &amp; Arduino</span><span lang="ko">10월 12일 — Fusion 360 + TouchDesigner &amp; Arduino 연동</span></h3>
+      <figure><img loading="lazy" src="assets/2022/08/Movements-and-Oscillators.png" alt="Diagram of clock movements and oscillators"></figure>
+      <p lang="en"><strong>Theme:</strong> the gear — a structure that transmits time and deforms it.</p>
+      <p lang="ko"><strong>주제 모듈:</strong> 기어(Gear) — 시간을 전달하고 변형하는 구조.</p>
+      <dl>
+        <dt><span lang="en">In class</span><span lang="ko">실습</span></dt>
+        <dd><ul>
+          <li><span lang="en">Physical tests in Fusion 360, on clock gearing</span><span lang="ko">Fusion 360 활용 물리 법칙 테스트 (시계 기어 관련)</span></li>
+          <li><span lang="en">TouchDesigner from the ground up: TOP / CHOP / DAT / SOP, generating real-time visuals</span><span lang="ko">TouchDesigner 기초 &amp; 기본: TOP / CHOP / DAT / SOP, 실시간 비주얼 생성</span></li>
+          <li><span lang="en">TouchDesigner ↔ Arduino (Serial / OSC), normalising and smoothing sensor values</span><span lang="ko">TouchDesigner ↔ Arduino 연동(Serial / OSC), 센서 값 정규화·스무딩</span></li>
+          <li><span lang="en">Per-team meetings ahead of the midterm review</span><span lang="ko">중간 발표 평가를 위한 팀별 개별 면담</span></li>
+        </ul></dd>
+        <dt><span lang="en">Questions</span><span lang="ko">핵심 질문</span></dt>
+        <dd><ul>
+          <li><span lang="en">What sense of time does a gear ratio create?</span><span lang="ko">회전비(기어비)는 시간의 어떤 감각을 만드는가?</span></li>
+          <li><span lang="en">Do we use the sensor value raw, or interpret it first?</span><span lang="ko">센서 값을 그대로 쓸 것인가, 해석해서 쓸 것인가?</span></li>
+        </ul></dd>
+        <dt><span lang="en">Checkpoint</span><span lang="ko">체크포인트</span></dt>
+        <dd><span lang="en">One modelled gear assembly · a stable 1–3 channel stream landing in TouchDesigner</span><span lang="ko">기어 구조 모델링 1개 + TD에서 센서 1~3채널 안정 스트림</span></dd>
+        <dt><span lang="en">From the Time class</span><span lang="ko">시간 수업에서</span></dt>
+        <dd><span lang="en">This is the densest overlap of the semester. See <a href="ideas-craft.html#ratios">gear ratios</a>, <a href="ideas-craft.html#movements">movements and escapements</a> and the <a href="ideas-craft.html#antikythera">Antikythera Mechanism</a> in Ideas, and <a href="syllabus.html#week-3">Week 3, Time Machines</a> — oscillator, escapement, display — in the Time syllabus.</span><span lang="ko">한 학기에서 겹침이 가장 두꺼운 주차입니다. 아이디어의 <a href="ideas-craft.html#ratios">기어비</a>, <a href="ideas-craft.html#movements">무브먼트와 탈진기</a>, <a href="ideas-craft.html#antikythera">안티키테라 기계</a>, 그리고 시간 수업 <a href="syllabus.html#week-3">3주차 타임머신</a>의 진동자·탈진기·표시장치를 함께 보세요.</span></dd>
+        <dt><span lang="en">References</span><span lang="ko">레퍼런스</span></dt>
+        <dd><span lang="en"><a href="workshop-references.html#ref-millon">A Million Times</a>, <a href="workshop-references.html#ref-woodenmirror">Wooden Mirror</a>, <a href="workshop-references.html#ref-textrain">Text Rain</a></span><span lang="ko"><a href="workshop-references.html#ref-millon">A Million Times</a>, <a href="workshop-references.html#ref-woodenmirror">Wooden Mirror</a>, <a href="workshop-references.html#ref-textrain">Text Rain</a></span></dd>
+      </dl>
+    </article>
+
+    <!-- WEEK 8 -->
+    <article class="week" id="week-8">
+      <h3><span class="wk">Week 8</span> <span lang="en">Oct 19 — Midterm Review</span><span lang="ko">10월 19일 — 중간 발표 평가 (중간고사)</span></h3>
+      <figure><img loading="lazy" src="assets/2025/09/Time-Machines.png" alt="Historical timekeeping mechanisms"></figure>
+      <p lang="en"><strong>Act 2 concludes: Time Machine.</strong> A working device, presented live.</p>
+      <p lang="ko"><strong>Act 2 마무리: Time Machine.</strong> 작동하는 장치를 현장에서 시연합니다.</p>
+      <dl>
+        <dt><span lang="en">Assessed on</span><span lang="ko">평가 초점</span></dt>
+        <dd><ul>
+          <li><span lang="en">Has the time concept been translated into the way the device works?</span><span lang="ko">시간 개념이 장치의 작동 방식으로 번역되었는가?</span></li>
+          <li><span lang="en">Is the design of Speed · Repetition · Delay · Interruption visible in the thing itself?</span><span lang="ko">Speed·Repetition·Delay·Interruption의 설계가 보이는가?</span></li>
+        </ul></dd>
+        <dt><span lang="en">Submit</span><span lang="ko">제출</span></dt>
+        <dd><span lang="en">Live demonstration of the working device · a 20–40 second demo video · a one-page diagram and brief · 5 lines of test log. Full brief: <a href="workshop-assignments.html#midterm">Midterm — Time Machine</a>.</span><span lang="ko">작동 장치 현장 시연 + 데모 영상 20~40초 + 1p 구조도/기획서 + 테스트 로그 5줄. 상세 안내: <a href="workshop-assignments.html#midterm">중간 과제 — Time Machine</a>.</span></dd>
+        <dt><span lang="en">From the Time class</span><span lang="ko">시간 수업에서</span></dt>
+        <dd><span lang="en">Every historical time machine is an oscillator, an escapement and a display. Say which is which in yours.</span><span lang="ko">역사 속의 모든 타임머신은 진동자와 탈진기와 표시장치로 이루어져 있습니다. 여러분의 장치에서 그 셋이 각각 무엇인지 말할 수 있어야 합니다.</span></dd>
+      </dl>
+    </article>
+
+    <!-- WEEK 9 -->
+    <article class="week" id="week-9">
+      <h3><span class="wk">Week 9</span> <span lang="en">Oct 26 — MMCA Group Visit</span><span lang="ko">10월 26일 — 국립현대미술관(MMCA) 단체 관람</span></h3>
+      <p lang="en"><strong>Theme:</strong> time in the gallery — how long does an audience stay?</p>
+      <p lang="ko"><strong>주제 모듈:</strong> 전시장의 시간 — 관객은 얼마나 오래 머무는가.</p>
+      <dl>
+        <dt><span lang="en">In class</span><span lang="ko">실습</span></dt>
+        <dd><span lang="en">Research on space, memory and temporality in installation art. Afterwards, each team records the elements that could connect to its own project.</span><span lang="ko">설치 미술의 공간·기억·시간성 리서치 / 관람 후 각 팀 프로젝트와 연결 가능한 요소 기록.</span></dd>
+        <dt><span lang="en">Questions</span><span lang="ko">핵심 질문</span></dt>
+        <dd><ul>
+          <li><span lang="en">Which elements created immersion without any technology at all?</span><span lang="ko">기술 없이도 몰입을 만든 요소는 무엇이었나?</span></li>
+          <li><span lang="en">What decided how long an audience stayed in front of a work?</span><span lang="ko">작품 앞에서 관객의 체류 시간을 결정한 것은 무엇인가?</span></li>
+        </ul></dd>
+        <dt><span lang="en">Checkpoint</span><span lang="ko">체크포인트</span></dt>
+        <dd><span lang="en">A one-page observation note — circulation / light level / sound / dwell time</span><span lang="ko">관찰 노트 1p (동선 / 조도 / 소리 / 체류 시간)</span></dd>
+        <dt><span lang="en">Note</span><span lang="ko">안내</span></dt>
+        <dd><span lang="en">This visit may be moved to Sat Oct 24 or Sun Oct 25.</span><span lang="ko">이 관람은 10/24(토) 또는 10/25(일)로 대체 진행될 수 있습니다.</span></dd>
+        <dt><span lang="en">From the Time class</span><span lang="ko">시간 수업에서</span></dt>
+        <dd><span lang="en">The Time course sets aside one week for a collection visit for exactly this reason — see <a href="syllabus.html#week-5">Week 5</a>. Going to look at objects is a technical exercise, not a day off.</span><span lang="ko">시간 수업도 같은 이유로 한 주를 소장품 관람에 씁니다 — <a href="syllabus.html#week-5">5주차</a>를 보세요. 사물을 보러 가는 것은 쉬는 날이 아니라 기술적 훈련입니다.</span></dd>
+      </dl>
+    </article>
+
+    <!-- WEEK 10 -->
+    <article class="week" id="week-10">
+      <h3><span class="wk">Week 10</span> <span lang="en">Nov 2 — Unreal Engine Basics</span><span lang="ko">11월 2일 — Unreal Engine 기초</span></h3>
+      <p lang="en"><strong>Act 3 begins: the virtual space as a place.</strong> A virtual space is not a backdrop; it is the stage on which an experience of time happens.</p>
+      <p lang="ko"><strong>Act 3 시작: 가상 공간을 "장소"로.</strong> 가상 공간은 배경이 아니라 시간 경험의 무대입니다.</p>
+      <dl>
+        <dt><span lang="en">In class</span><span lang="ko">실습</span></dt>
+        <dd><ul>
+          <li><span lang="en">Unreal Engine basics (UI): creating a project, managing assets, building a level, cameras / lights / materials</span><span lang="ko">Unreal Engine 기초(UI): 프로젝트 생성, 에셋 관리, 레벨 구성, 카메라 / 라이트 / 머티리얼</span></li>
+          <li><span lang="en">Blueprint basics (with the underlying C++ concepts): how classes, events and variables relate</span><span lang="ko">블루프린트 기초(C++ 개념 포함): 클래스·이벤트·변수의 관계 이해</span></li>
+          <li><span lang="en">First blockout pass — circulation, sightlines, rhythm</span><span lang="ko">블록아웃(동선 / 시야 / 리듬) 1차 배치</span></li>
+        </ul></dd>
+        <dt><span lang="en">Questions</span><span lang="ko">핵심 질문</span></dt>
+        <dd><ul>
+          <li><span lang="en">How does a virtual space become the stage for an experience of time?</span><span lang="ko">가상 공간은 어떻게 시간 경험의 무대가 되는가?</span></li>
+          <li><span lang="en">When you design interaction without code, what has to be defined first?</span><span lang="ko">코드 없이 상호작용을 설계할 때 무엇을 먼저 정의해야 하는가?</span></li>
+        </ul></dd>
+        <dt><span lang="en">Checkpoint</span><span lang="ko">체크포인트</span></dt>
+        <dd><span lang="en">One blockout level · a 30-second walkthrough video</span><span lang="ko">블록아웃 레벨 1개 + 30초 워크스루 영상</span></dd>
+        <dt><span lang="en">From the Time class</span><span lang="ko">시간 수업에서</span></dt>
+        <dd><span lang="en"><a href="ideas-media.html">Media</a> in Ideas — how film, literature, music and games sit inside time. A level is a medium that lives in time too; the same questions apply.</span><span lang="ko">아이디어의 <a href="ideas-media.html">매체</a> — 영화·문학·음악·게임이 시간 속에 어떻게 자리 잡는가. 레벨 역시 시간 속에 사는 매체이고, 같은 질문이 그대로 적용됩니다.</span></dd>
+        <dt><span lang="en">References</span><span lang="ko">레퍼런스</span></dt>
+        <dd><span lang="en"><a href="workshop-references.html#ref-berlberl">Berl-Berl</a>, <a href="workshop-references.html#ref-legiblecity">The Legible City</a>, <a href="workshop-references.html#ref-oneness">ONENESS</a></span><span lang="ko"><a href="workshop-references.html#ref-berlberl">Berl-Berl</a>, <a href="workshop-references.html#ref-legiblecity">The Legible City</a>, <a href="workshop-references.html#ref-oneness">ONENESS</a></span></dd>
+      </dl>
+    </article>
+
+    <!-- WEEK 11 -->
+    <article class="week" id="week-11">
+      <h3><span class="wk">Week 11</span> <span lang="en">Nov 9 — Blueprints: Event → State → Change</span><span lang="ko">11월 9일 — 블루프린트 기본 (이벤트 → 상태 → 변화)</span></h3>
+      <figure><img loading="lazy" src="assets/2022/08/Easing.png" alt="Easing curves"></figure>
+      <p lang="en"><strong>Theme:</strong> a response is not a feature, it is a piece of direction.</p>
+      <p lang="ko"><strong>주제 모듈:</strong> 반응은 "기능"이 아니라 "연출"이다.</p>
+      <dl>
+        <dt><span lang="en">In class</span><span lang="ko">실습</span></dt>
+        <dd><span lang="en">Blueprint structure, events / variables / triggers / timelines, and implementing object responses to keyboard or sensor input.</span><span lang="ko">블루프린트 기본 구조, 이벤트 / 변수 / 트리거 / 타임라인, 키보드 또는 센서 입력에 따른 오브젝트 반응 구현.</span></dd>
+        <dt><span lang="en">Questions</span><span lang="ko">핵심 질문</span></dt>
+        <dd><ul>
+          <li><span lang="en">What state transition should the audience's action produce?</span><span lang="ko">관객의 행동은 어떤 상태 전환을 만들어야 하는가?</span></li>
+          <li><span lang="en">How much delay and acceleration makes a response <em>felt</em>?</span><span lang="ko">반응이 "느껴지게" 만드는 지연과 가속의 양은 얼마인가?</span></li>
+        </ul></dd>
+        <dt><span lang="en">Checkpoint</span><span lang="ko">체크포인트</span></dt>
+        <dd><span lang="en">A 20-second input → response demo video · a state diagram (Idle / Active / Climax)</span><span lang="ko">입력 → 반응 데모 영상 20초 + 상태도 (Idle / Active / Climax)</span></dd>
+        <dt><span lang="en">From the Time class</span><span lang="ko">시간 수업에서</span></dt>
+        <dd><span lang="en"><a href="ideas-experience.html#easings">Easings</a> in Ideas is exactly this week's material — the shape of a curve is the difference between a mechanism responding and a mechanism <em>seeming alive</em>. See also <a href="ideas-experience.html#technical">state over time</a>.</span><span lang="ko">아이디어의 <a href="ideas-experience.html#easings">이징</a> 항목이 정확히 이번 주의 재료입니다. 곡선의 모양이 "반응하는 장치"와 "살아 있는 것처럼 보이는 장치"를 가릅니다. <a href="ideas-experience.html#technical">시간에 따른 상태 관리</a>도 함께 보세요.</span></dd>
+      </dl>
+    </article>
+
+    <!-- WEEK 12 -->
+    <article class="week" id="week-12">
+      <h3><span class="wk">Week 12</span> <span lang="en">Nov 16 — Final Pre-crit</span><span lang="ko">11월 16일 — 기말 사전 발표</span></h3>
+      <p lang="en"><strong>Theme:</strong> fixing the minimum conditions under which the final work runs.</p>
+      <p lang="ko"><strong>주제 모듈:</strong> 최종 작품의 최소 작동 조건 확정.</p>
+      <dl>
+        <dt><span lang="en">In class</span><span lang="ko">실습</span></dt>
+        <dd><span lang="en">Present the final work's title, concept, technical structure, spatial layout, audience circulation and Unreal implementation plan. Settle roles and the remaining schedule.</span><span lang="ko">최종 작품의 제목, 개념, 기술 구성, 공간 구성, 관객 동선, Unreal 구현 계획 발표 / 역할 분담 및 잔여 일정 확정.</span></dd>
+        <dt><span lang="en">Questions</span><span lang="ko">핵심 질문</span></dt>
+        <dd><ul>
+          <li><span lang="en">Is what we have now an exhibition flow, or a fragment of a demo?</span><span lang="ko">지금은 "전시 흐름"인가 "데모 조각"인가?</span></li>
+          <li><span lang="en">Which feature absolutely has to be built, and which do we drop on purpose?</span><span lang="ko">반드시 구현해야 할 핵심 기능과, 과감히 포기할 기능은 무엇인가?</span></li>
+        </ul></dd>
+        <dt><span lang="en">Checkpoint</span><span lang="ko">체크포인트</span></dt>
+        <dd><span lang="en">A first draft of the one-page install and operations checklist. Deck up to Drive by 6 PM the evening before.</span><span lang="ko">설치 운영 체크리스트 초안 1p. 발표 자료는 전날 저녁 6시까지 구글 드라이브에 업로드합니다.</span></dd>
+      </dl>
+    </article>
+
+    <!-- WEEK 13 -->
+    <article class="week" id="week-13">
+      <h3><span class="wk">Week 13</span> <span lang="en">Nov 23 — Integration: Arduino ↔ TouchDesigner ↔ Unreal</span><span lang="ko">11월 23일 — 통합 연동: Arduino ↔ TouchDesigner ↔ Unreal Engine</span></h3>
+      <p lang="en"><strong>Theme:</strong> growing week 7's wiring into the whole system.</p>
+      <p lang="ko"><strong>주제 모듈:</strong> 7주차의 연동 구조를 최종 시스템으로 확장하기.</p>
+      <dl>
+        <dt><span lang="en">In class</span><span lang="ko">실습</span></dt>
+        <dd><ul>
+          <li><span lang="en">Building the Arduino → TouchDesigner (normalise / smooth) → Unreal (OSC) pipeline</span><span lang="ko">Arduino → TouchDesigner(정규화 / 스무딩) → Unreal(OSC) 파이프라인 구성</span></li>
+          <li><span lang="en">Worked example: opening and closing a toaster door, driving a camera move</span><span lang="ko">예제: Toaster 문 열고 닫기 + 카메라 위치 변동 인터랙션</span></li>
+        </ul></dd>
+        <dt><span lang="en">Questions</span><span lang="ko">핵심 질문</span></dt>
+        <dd><ul>
+          <li><span lang="en">Why does putting TouchDesigner at the hub make debugging and extending easier?</span><span lang="ko">왜 TD를 허브로 두면 디버깅과 확장이 쉬운가?</span></li>
+          <li><span lang="en">As inputs multiply, what priority rule keeps the experience from blurring?</span><span lang="ko">입력이 늘어날수록 경험이 흐려지지 않게 하는 "우선순위 규칙"은?</span></li>
+        </ul></dd>
+        <dt><span lang="en">Checkpoint</span><span lang="ko">체크포인트</span></dt>
+        <dd><span lang="en">A video of the chain running end to end: physical input → change in Unreal</span><span lang="ko">물리 입력 → UE 변화로 이어지는 연동 시연 영상</span></dd>
+        <dt><span lang="en">References</span><span lang="ko">레퍼런스</span></dt>
+        <dd><span lang="en"><a href="workshop-references.html#ref-box">BOX</a> — physical panel and virtual camera locked to one timeline; <a href="workshop-references.html#ref-pulseroom">Pulse Room</a> — sensor data expanding into a whole room.</span><span lang="ko"><a href="workshop-references.html#ref-box">BOX</a> — 물리 패널과 가상 카메라를 하나의 시간축에 맞춘 사례. <a href="workshop-references.html#ref-pulseroom">Pulse Room</a> — 센서 데이터가 공간 전체로 확장되는 사례.</span></dd>
+      </dl>
+    </article>
+
+    <!-- WEEK 14 -->
+    <article class="week" id="week-14">
+      <h3><span class="wk">Week 14</span> <span lang="en">Nov 30 — Hand Tracking / Install Prep</span><span lang="ko">11월 30일 — Unreal Engine + Hand Tracking / 설치 준비</span></h3>
+      <p lang="en"><strong>Theme:</strong> the hand — the most direct instrument for handling time.</p>
+      <p lang="ko"><strong>주제 모듈:</strong> 손 — 가장 직접적인 시간 조작 장치.</p>
+      <dl>
+        <dt><span lang="en">In class</span><span lang="ko">실습</span></dt>
+        <dd><ul>
+          <li><span lang="en">Hand tracking in Unreal Engine, and gesture-driven interaction</span><span lang="ko">언리얼 엔진 핸드 트래킹 연동 및 제스처 기반 인터랙션 구현</span></li>
+          <li><span lang="en">Install prep: equipment, space, power, circulation, spare parts</span><span lang="ko">설치 준비: 장비, 공간, 전원, 동선, 예비 부품</span></li>
+          <li><span lang="en">Per-team meetings</span><span lang="ko">팀별 면담</span></li>
+        </ul></dd>
+        <dt><span lang="en">Questions</span><span lang="ko">핵심 질문</span></dt>
+        <dd><ul>
+          <li><span lang="en">Which movement of the hand gives the sense of <em>touching</em> time?</span><span lang="ko">손의 어떤 동작이 "시간을 만진다"는 감각을 주는가?</span></li>
+          <li><span lang="en">Have you prepared for dropout, value spikes and restart?</span><span lang="ko">센서 끊김 / 값 튐 / 재시작 시나리오를 준비했는가?</span></li>
+        </ul></dd>
+        <dt><span lang="en">Checkpoint</span><span lang="ko">체크포인트</span></dt>
+        <dd><span lang="en">A hand-tracking interaction demo · a one-page install drawing</span><span lang="ko">핸드 트래킹 인터랙션 데모 + 설치 도면 1p</span></dd>
+        <dt><span lang="en">References</span><span lang="ko">레퍼런스</span></dt>
+        <dd><span lang="en"><a href="workshop-references.html#ref-manualinput">The Manual Input Sessions</a>, <a href="workshop-references.html#ref-augmentedshadow">Augmented Shadow – Inside</a>, <a href="workshop-references.html#ref-rainroom">Rain Room</a></span><span lang="ko"><a href="workshop-references.html#ref-manualinput">The Manual Input Sessions</a>, <a href="workshop-references.html#ref-augmentedshadow">Augmented Shadow – Inside</a>, <a href="workshop-references.html#ref-rainroom">Rain Room</a></span></dd>
+      </dl>
+    </article>
+
+    <!-- WEEKS 15 & 16 -->
+    <article class="week" id="week-15">
+      <h3><span class="wk">Weeks 15 · 16</span> <span lang="en">Dec 7 &amp; Dec 14 — Final Review</span><span lang="ko">12월 7일 &amp; 12월 14일 — 기말 발표 평가</span></h3>
+      <p lang="en"><strong>Act 3 concludes: Immersive Time.</strong> Split across two sessions, with external critics invited.</p>
+      <p lang="ko"><strong>Act 3 마무리: Immersive Time.</strong> 2회로 나누어 진행하며, 외부 평가 위원을 초청합니다.</p>
+      <dl>
+        <dt><span lang="en">Format</span><span lang="ko">운영</span></dt>
+        <dd><span lang="en">External critics invited. Team or individual: 10 minutes of presentation per person + 10 minutes of critique + 10 minutes of intermission and setup.</span><span lang="ko">외부 평가 위원 초청. 팀 또는 개인 발표: 인당 발표 10분 + 크리틱 10분 + 인터미션·준비 10분.</span></dd>
+        <dt><span lang="en">Assessed on</span><span lang="ko">평가 초점</span></dt>
+        <dd><span lang="en">Concept, technical completeness, interaction structure, audience experience, stability of the live run, and delivery.</span><span lang="ko">작품 개념, 기술 완성도, 인터랙션 구조, 관객 경험, 시연 안정성, 발표력.</span></dd>
+        <dt><span lang="en">Submit</span><span lang="ko">제출</span></dt>
+        <dd><span lang="en">Live demonstration · demo and documentation video · a two-page document including system diagram and operations checklist. Full brief: <a href="workshop-assignments.html#final">Final — Immersive Time</a>.</span><span lang="ko">라이브 시연 + 데모/기록 영상 + 2p 문서(구조도 / 운영 체크리스트 포함). 상세 안내: <a href="workshop-assignments.html#final">기말 과제 — Immersive Time</a>.</span></dd>
+      </dl>
+    </article>
+  </section>
+
+  <section id="grading">
+    <h2><span lang="en">Grading</span><span lang="ko">평가 요소</span></h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr>
+          <th><span lang="en">Weight</span><span lang="ko">비중</span></th>
+          <th><span lang="en">Component</span><span lang="ko">항목</span></th>
+        </tr></thead>
+        <tbody>
+          <tr><td>20%</td><td><span lang="en">Attendance</span><span lang="ko">출석</span></td></tr>
+          <tr><td>20%</td><td><span lang="en">Assignments &amp; discussion</span><span lang="ko">과제 / 토론</span></td></tr>
+          <tr><td>20%</td><td><span lang="en">Midterm</span><span lang="ko">중간시험</span></td></tr>
+          <tr><td>30%</td><td><span lang="en">Final</span><span lang="ko">기말시험</span></td></tr>
+          <tr><td>5%</td><td><span lang="en">Coursework (weekly critique participation)</span><span lang="ko">평소학습 (매주 크리틱 참여도)</span></td></tr>
+          <tr><td>5%</td><td><span lang="en">Presentation</span><span lang="ko">발표</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p lang="en">This is a production workshop, so it is graded on process, studio participation, how finished the project is, and how well feedback is absorbed — not on exams. In particular, the conversation and critique that happen in each week's waiting time count under "coursework".</p>
+    <p lang="ko">본 수업은 제작 중심 워크숍으로, 단순 시험보다 과정, 실습 참여, 프로젝트 완성도, 발표 및 피드백 반영 능력을 중심으로 평가합니다. 특히 매 수업의 대기 시간에 이루어지는 대화와 크리틱 참여도를 "평소학습" 항목에 반영합니다.</p>
+  </section>
+
+  <section id="policies">
+    <h2><span lang="en">Studio Policy</span><span lang="ko">수업 운영 안내</span></h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr>
+          <th><span lang="en">Item</span><span lang="ko">항목</span></th>
+          <th><span lang="en">Policy</span><span lang="ko">내용</span></th>
+        </tr></thead>
+        <tbody>
+          <tr>
+            <td><span lang="en">Conversation rule</span><span lang="ko">대화 원칙</span></td>
+            <td><span lang="en">While an AI generation, build or render is running, a critique runs inside the team or between teams. Waiting time is working time, not break time.</span><span lang="ko">AI 생성·빌드·렌더링 대기 시간에는 반드시 팀 내 또는 팀 간 크리틱을 진행합니다. 대기 시간은 휴식 시간이 아니라 작업 시간입니다.</span></td>
+          </tr>
+          <tr>
+            <td><span lang="en">Deck upload</span><span lang="ko">발표 자료 업로드</span></td>
+            <td><span lang="en">Every deck — midterm pre-crit, midterm, final pre-crit, final — goes up to Google Drive by 6 PM the evening before.</span><span lang="ko">모든 발표 자료(중간 사전 발표, 중간 발표, 기말 사전 발표, 기말 발표)는 발표 전날 저녁 6시까지 구글 드라이브에 업로드합니다.</span></td>
+          </tr>
+          <tr>
+            <td><span lang="en">AI cost</span><span lang="ko">AI 사용 비용</span></td>
+            <td><span lang="en">One Claude account is shared per team of three (maximum three per team).</span><span lang="ko">Claude 계정은 3인 1팀 기준으로 공동 사용합니다(팀당 최대 3인).</span></td>
+          </tr>
+          <tr>
+            <td><span lang="en">Online weeks</span><span lang="ko">온라인 진행 주차</span></td>
+            <td><span lang="en">Weeks 2 (Sept 7), 3 (Sept 14) and 6 (Oct 5) run online or as recorded lectures. Every class is recorded on Zoom.</span><span lang="ko">2주차(9/7), 3주차(9/14), 6주차(10/5)는 온라인 또는 녹화 강의로 진행합니다. 모든 수업은 ZOOM 녹화로 진행됩니다.</span></td>
+          </tr>
+          <tr>
+            <td><span lang="en">Teams</span><span lang="ko">팀 구성</span></td>
+            <td><span lang="en">Teams of three are matched from the week 1 survey, balancing technical strengths and interests. The team is also the unit that shares a Claude account, and it carries both the midterm and the final. Changing teams afterwards is not normally possible.</span><span lang="ko">1주차 설문을 바탕으로 기술적 역량과 관심 분야의 균형을 고려해 3인 1팀을 매칭합니다. 팀은 Claude 계정을 공동 사용하는 단위이자 중간·기말 프로젝트를 함께 진행하는 단위입니다. 팀 구성 후 변경은 원칙적으로 어렵습니다.</span></td>
+          </tr>
+          <tr>
+            <td><span lang="en">Schedule change</span><span lang="ko">일정 변경</span></td>
+            <td><span lang="en">The week 9 MMCA group visit may be moved to Sat Oct 24 or Sun Oct 25.</span><span lang="ko">9주차 국립현대미술관 단체 관람은 10/24(토) 또는 10/25(일)로 대체 진행될 수 있습니다.</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="tools">
+    <h2><span lang="en">Tools &amp; Installation</span><span lang="ko">도구와 설치 안내</span></h2>
+    <p lang="en">Install each of these before the week that uses it. Several are large downloads — do it on a connection you trust.</p>
+    <p lang="ko">각 주차 실습 전까지 아래 소프트웨어를 미리 설치해 두세요. 용량이 크므로 안정적인 인터넷 환경에서 설치하기를 권합니다.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>Claude (CLI / API / MCP)</h3>
+        <p><span lang="en">Installed in week 2. One account shared per team of three — check the billing and account policy before you install.</span><span lang="ko">2주차 설치 실습 예정. 계정은 3인 1팀 기준으로 공동 사용합니다. 설치 전 결제·계정 정책을 반드시 확인하세요.</span></p>
+      </div>
+      <div class="card">
+        <h3>GitHub</h3>
+        <p><span lang="en">Create and set up an account. Week 2 publishes the first deliverable (HTML) through GitHub Pages.</span><span lang="ko">계정 생성 및 설정. 2주차에 GitHub Pages로 첫 결과물(HTML)을 퍼블리싱합니다.</span></p>
+      </div>
+      <div class="card">
+        <h3>Unreal Engine 5.4</h3>
+        <p><span lang="en">Install the Epic Games Launcher, then pick version 5.4 in the Unreal Engine tab. The central tool of the course from week 10 on.</span><span lang="ko">에픽게임즈 런처 설치 후 → Unreal Engine 탭에서 버전 5.4 선택 설치. 10주차부터 사용하는 이 수업의 중심 도구입니다.</span></p>
+      </div>
+      <div class="card">
+        <h3>Twinmotion</h3>
+        <p><span lang="en">Free from the Epic Games Launcher. Used for spatial visualisation and fast prototyping.</span><span lang="ko">에픽게임즈 런처에서 무료로 설치 가능. 공간 시각화 및 빠른 프로토타이핑에 활용합니다.</span></p>
+      </div>
+      <div class="card">
+        <h3>Arduino IDE</h3>
+        <p><span lang="en">Latest version from the Arduino site. Used from week 4; the board is bought separately.</span><span lang="ko">아두이노 공식 사이트에서 최신 버전 다운로드. 4주차부터 사용하며, 보드는 별도 구매합니다.</span></p>
+      </div>
+      <div class="card">
+        <h3>Fusion 360</h3>
+        <p><span lang="en">Free under the Autodesk education licence (student verification). Used for the gear modelling in week 7.</span><span lang="ko">오토데스크 교육용 라이선스(학생 인증)로 무료 사용. 7주차 기어 구조 모델링에 사용합니다.</span></p>
+      </div>
+      <div class="card">
+        <h3>TouchDesigner</h3>
+        <p><span lang="en">The Non-Commercial version is free. It is the hub between sensors and Unreal, from week 7.</span><span lang="ko">비상업용(Non-Commercial) 버전 무료. 센서와 언리얼을 잇는 허브로 7주차부터 사용합니다.</span></p>
+      </div>
+      <div class="card">
+        <h3>MadMapper</h3>
+        <p><span lang="en">Projection-mapping software. Used in the week 6 recorded lecture, so install before mid-semester.</span><span lang="ko">프로젝션 매핑 전용 소프트웨어. 6주차 녹화 강의에서 사용하므로 학기 중반 이전에 설치 완료하세요.</span></p>
+      </div>
+    </div>
+
+    <h3><span lang="en">Arduino board</span><span lang="ko">아두이노 보드 구매</span></h3>
+    <p lang="en">Either of these starter kits covers everything week 4 needs — an Uno R3 six-piece kit (around ₩27,500) or a 58-piece coding starter kit (around ₩39,800). If you already own an Uno and a handful of sensors, you do not need to buy anything.</p>
+    <p lang="ko">4주차에 필요한 것은 아래 스타터 키트 중 하나로 모두 충족됩니다. 아두이노 우노 R3 6종 키트(약 27,500원) 또는 아두이노 코딩 58종 스타터 키트(약 39,800원)입니다. 이미 우노 보드와 센서 몇 개를 가지고 있다면 따로 구매하지 않아도 됩니다.</p>
+    <p lang="en">Component notes — real-time clocks, quartz movements, stepper motors, synchronous AC motors — are collected in <a href="resources.html#hardware">Resources</a>.</p>
+    <p lang="ko">부품 관련 정보(실시간 시계 RTC, 쿼츠 무브먼트, 스테퍼 모터, 동기 AC 모터)는 <a href="resources.html#hardware">자료실</a>에 정리되어 있습니다.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <p lang="en">Original text, images and slides remain the work of their respective authors.</p>
+    <p lang="ko">원문·이미지·슬라이드의 저작권은 각 저작자에게 있습니다.</p>
+  </div>
+</footer>
+
+</body>
+</html>

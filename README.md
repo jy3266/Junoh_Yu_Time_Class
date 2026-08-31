@@ -1,6 +1,13 @@
 # Time — Course Site (Korean / English)
 
-A bilingual (한국어 / English) static course website for **Time**.
+A bilingual (한국어 / English) static course website. It carries two related courses:
+
+- **언리얼 기반 실감 콘텐츠 제작 워크숍** (Unreal Immersive Content Workshop) — the current course. Time as raw
+  material, run through AI collaboration tools, Arduino and Fusion 360, TouchDesigner and MadMapper, and Unreal Engine.
+- **Time** — the production course the workshop was built on. Its syllabus, assignments, ideas and resources stay here,
+  and the workshop links back into them week by week.
+
+The main nav splits into those two tabs, with Ideas, Resources and Gallery shared between them.
 
 This copy exists as a working template: the layout and navigation are the scaffold, and the content is in place so that
 each section can be swapped for your own material.
@@ -22,9 +29,12 @@ A light/dark theme toggle works the same way, via `data-theme`.
 
 | File | Section |
 | --- | --- |
-| `index.html` | Home / overview, learning objectives, past sessions |
-| `syllabus.html` | 02025 syllabus — all 14 weeks, readings, slide decks, grading |
-| `assignments.html` | Theme (*Complications*), deliverables, per-assignment briefs |
+| `index.html` | Home — the workshop, the Time course behind it, and the section index |
+| `workshop-syllabus.html` | Workshop syllabus — three acts, 16 weeks, grading, studio policy, tool setup |
+| `workshop-assignments.html` | Workshop briefs — prototypes, *Time Machine* midterm, *Immersive Time* final |
+| `workshop-references.html` | 23 reference works, each with its point of contact with the course |
+| `syllabus.html` | Time syllabus — all 14 weeks, readings, slide decks, grading |
+| `assignments.html` | Time assignments — theme (*Complications*), deliverables, per-assignment briefs |
 | `ideas.html` | Index of the six Ideas sections |
 | `ideas-science.html` | Time and space, the arrow of time, relativity, uncertainty |
 | `ideas-experience.html` | Perception, memory, code as a temporal art form, technical topics |
@@ -40,7 +50,7 @@ A light/dark theme toggle works the same way, via `data-theme`.
 ```
 index.html, syllabus.html, …   the pages
 css/style.css                  tokens, layout, light/dark, language rules
-js/site.js                     language + theme toggle, active nav link
+js/site.js                     language + theme toggle, nav submenus, active nav link
 assets/YYYY/MM/…               images, GIFs, slide PDFs, Arduino zips
 ```
 

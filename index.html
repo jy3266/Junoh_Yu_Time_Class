@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Time — Home</title>
-<meta name="description" content="Time: a production course about the deep mysteries and hands-on craft of timekeeping.">
-<link rel="stylesheet" href="css/style.css?v=2">
-<script src="js/site.js?v=2"></script>
+<meta name="description" content="Course site for the Unreal-based immersive content workshop, and for Time, the production course it was built on.">
+<link rel="stylesheet" href="css/style.css?v=3">
+<script src="js/site.js?v=3"></script>
 </head>
 <body>
 
@@ -26,8 +26,21 @@
 <nav class="mainnav" aria-label="Main">
   <ul>
     <li><a href="index.html"><span lang="en">Home</span><span lang="ko">홈</span></a></li>
-    <li><a href="syllabus.html"><span lang="en">02025 Syllabus</span><span lang="ko">02025 실러버스</span></a></li>
-    <li><a href="assignments.html"><span lang="en">02025 Assignments</span><span lang="ko">02025 과제</span></a></li>
+    <li class="navgroup">
+      <button type="button" class="navgroup-btn" aria-expanded="false"><span lang="en">Unreal Workshop</span><span lang="ko">언리얼 기반 실감 콘텐츠 제작 워크숍</span></button>
+      <ul class="submenu">
+        <li><a href="workshop-syllabus.html"><span lang="en">Workshop Syllabus</span><span lang="ko">워크숍 실러버스</span></a></li>
+        <li><a href="workshop-assignments.html"><span lang="en">Workshop Assignments</span><span lang="ko">워크숍 과제</span></a></li>
+        <li><a href="workshop-references.html"><span lang="en">Reference Works</span><span lang="ko">레퍼런스 작품</span></a></li>
+      </ul>
+    </li>
+    <li class="navgroup">
+      <button type="button" class="navgroup-btn" aria-expanded="false"><span lang="en">Time</span><span lang="ko">시간</span></button>
+      <ul class="submenu">
+        <li><a href="syllabus.html"><span lang="en">Syllabus</span><span lang="ko">실러버스</span></a></li>
+        <li><a href="assignments.html"><span lang="en">Assignments</span><span lang="ko">과제</span></a></li>
+      </ul>
+    </li>
     <li><a href="ideas.html"><span lang="en">Ideas</span><span lang="ko">아이디어</span></a></li>
     <li><a href="resources.html"><span lang="en">Resources</span><span lang="ko">자료실</span></a></li>
     <li><a href="gallery.html"><span lang="en">Gallery</span><span lang="ko">갤러리</span></a></li>
@@ -37,16 +50,33 @@
 <main>
 
   <div class="hero">
-    <h1><span lang="en">Time</span><span lang="ko">시간</span></h1>
-    <p class="meta"><span lang="en">Thursdays 9:30AM–Noon</span><span lang="ko">목요일 오전 9:30–정오</span></p>
+    <div class="course-code">FTM4030</div>
+    <h1><span lang="en">Unreal Immersive Content Workshop</span><span lang="ko">언리얼 기반 실감 콘텐츠 제작 워크숍</span></h1>
+    <p class="meta"><span lang="en">Fall 2026 · 16 weeks</span><span lang="ko">2026학년도 2학기 · 16주</span></p>
     <p class="lede">
-      <span lang="en">Time is at once fundamental and mysterious. A production course about big ideas — and the hands-on craft of measuring, reflecting, and predicting the patterns of time.</span>
-      <span lang="ko">시간은 가장 근본적이면서 동시에 가장 신비로운 것입니다. 거대한 관념을 다루면서, 시간의 패턴을 측정하고 성찰하고 예측하는 실제 제작 기술을 함께 익히는 수업입니다.</span>
+      <span lang="en">A studio workshop that takes <em>time</em> as its raw material and strings AI collaboration, physical computing, real-time media and Unreal Engine into a single production pipeline.</span>
+      <span lang="ko">시간(Time)을 재료로 삼아, AI 협업 도구와 피지컬 컴퓨팅, 실시간 미디어, 그리고 언리얼 엔진을 하나의 제작 파이프라인으로 잇는 스튜디오형 워크숍입니다.</span>
     </p>
   </div>
 
+  <section id="workshop">
+    <h2><span lang="en">The Workshop</span><span lang="ko">워크숍</span></h2>
+    <div lang="en">
+      <p>Over one semester you translate your own idea of time first into a <strong>device</strong>, then into a <strong>space</strong>. The midterm, <em>Time Machine</em>, is a physical mechanism built with Arduino, Fusion 360, TouchDesigner and MadMapper. The final, <em>Immersive Time</em>, is an installation in Unreal Engine that the audience's hands and body enter.</p>
+      <p>And the most important activity in the room is conversation. While the AI generates, builds and renders, waiting time is unavoidable — we use it as critique time. Technology makes us wait; conversation turns that waiting into work.</p>
+      <p>Start with the <a href="workshop-syllabus.html">workshop syllabus</a> for the sixteen weeks, the <a href="workshop-assignments.html">assignment briefs</a> for what is due, and the <a href="workshop-references.html">reference works</a> for the twenty-three pieces we look at.</p>
+    </div>
+    <div lang="ko">
+      <p>한 학기 동안 여러분은 자신만의 시간 개념을 먼저 <strong>장치(Device)</strong>로, 그다음 <strong>공간(Space)</strong>으로 번역합니다. 중간 과제 <em>Time Machine</em>은 Arduino·Fusion 360·TouchDesigner·MadMapper로 만드는 물리 장치이고, 기말 과제 <em>Immersive Time</em>은 관객의 손과 몸이 개입하는 언리얼 엔진 기반의 설치입니다.</p>
+      <p>그리고 이 공간에서 가장 중요한 활동은 대화입니다. AI가 생성·빌드·렌더링을 수행하는 동안에는 필연적으로 기다리는 시간이 발생하고, 우리는 그 시간을 크리틱의 시간으로 씁니다. 기술은 우리를 기다리게 하고, 대화는 그 기다림을 작업으로 바꿉니다.</p>
+      <p>16주 일정은 <a href="workshop-syllabus.html">워크숍 실러버스</a>에, 제출물은 <a href="workshop-assignments.html">과제</a> 페이지에, 함께 보는 23점의 작품은 <a href="workshop-references.html">레퍼런스 작품</a> 페이지에 있습니다.</p>
+    </div>
+  </section>
+
   <section id="overview">
-    <h2><span lang="en">Overview</span><span lang="ko">개요</span></h2>
+    <h2><span lang="en">Time — the ground it was built on</span><span lang="ko">시간 — 이 워크숍의 바탕</span></h2>
+    <p lang="en">This workshop grew out of <em>Time</em>, a production course about the deep mysteries and the hands-on craft of timekeeping. That course's syllabus, assignments, ideas and resources are all still here, and the workshop borrows from them week by week.</p>
+    <p lang="ko">이 워크숍은 시간의 깊은 신비와 시계 제작의 실제 기술을 함께 다루는 제작 수업 <em>시간(Time)</em>에서 자라났습니다. 그 수업의 실러버스, 과제, 아이디어, 자료는 모두 이 사이트에 그대로 남아 있으며, 워크숍은 매주 그 내용을 빌려 씁니다.</p>
     <div lang="en">
       <p>Time is at once fundamental and mysterious. From the 2000-year-old Antikythera Mechanism to modern cesium-fountain clocks, humans have long sought to understand temporal patterns in nature, and build mechanisms to measure, reflect and predict those patterns. We're at a unique moment, one in which we've developed the ability to perceive relativistic effects on time at the smallest scales, while struggling to think and plan across generations.</p>
       <p>In this course we'll reflect on the deep mysteries of time while also gaining hands-on skills applicable to temporal media and technologies. Topics will range from historical clock and orrery design through modern computer architecture ("A computer is a clock with benefits" writes Paul Ford in Bloomberg's <a href="https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/#lets-begin">issue dedicated to code</a>). Practically, we'll build mechanical and software clocks; experiment with time-series data and time protocols; and survey techniques for digital signal processing and software state transitions. Students will execute several production assignments throughout the semester.</p>
@@ -79,15 +109,37 @@
 
   <section id="sections">
     <h2><span lang="en">Course Sections</span><span lang="ko">수업 구성</span></h2>
+
+    <h3><span lang="en">Unreal Immersive Content Workshop</span><span lang="ko">언리얼 기반 실감 콘텐츠 제작 워크숍</span></h3>
+    <div class="cards">
+      <a class="card" href="workshop-syllabus.html">
+        <h3><span lang="en">Workshop Syllabus</span><span lang="ko">워크숍 실러버스</span></h3>
+        <p><span lang="en">Sixteen weeks in three acts: themes, in-class work, key questions, checkpoints, grading, studio policy and tool setup.</span><span lang="ko">세 개의 Act로 이루어진 16주 — 주제 모듈, 실습, 핵심 질문, 체크포인트, 평가, 운영 안내, 도구 설치.</span></p>
+      </a>
+      <a class="card" href="workshop-assignments.html">
+        <h3><span lang="en">Workshop Assignments</span><span lang="ko">워크숍 과제</span></h3>
+        <p><span lang="en">The prototypes, the Time Machine midterm and the Immersive Time final — requirements, deliverables and checklists.</span><span lang="ko">프로토타입, 중간 과제 Time Machine, 기말 과제 Immersive Time — 요구사항, 제출물, 체크리스트.</span></p>
+      </a>
+      <a class="card" href="workshop-references.html">
+        <h3><span lang="en">Reference Works</span><span lang="ko">레퍼런스 작품</span></h3>
+        <p><span lang="en">Twelve core works plus eleven deeper references, each with the point where it touches the course.</span><span lang="ko">핵심 작품 12선과 심화 레퍼런스 11선 — 각 작품이 수업과 만나는 지점까지.</span></p>
+      </a>
+    </div>
+
+    <h3><span lang="en">Time</span><span lang="ko">시간</span></h3>
     <div class="cards">
       <a class="card" href="syllabus.html">
-        <h3><span lang="en">02025 Syllabus</span><span lang="ko">02025 실러버스</span></h3>
+        <h3><span lang="en">Syllabus</span><span lang="ko">실러버스</span></h3>
         <p><span lang="en">The 14-week weekly schedule: themes, activities, readings, questions, and slide decks.</span><span lang="ko">14주 주차별 일정 — 주제, 활동, 읽기 자료, 토론 질문, 강의 슬라이드.</span></p>
       </a>
       <a class="card" href="assignments.html">
-        <h3><span lang="en">02025 Assignments</span><span lang="ko">02025 과제</span></h3>
+        <h3><span lang="en">Assignments</span><span lang="ko">과제</span></h3>
         <p><span lang="en">This year's theme, all deliverables, and the detail for each production assignment.</span><span lang="ko">올해의 주제, 제출물 목록, 각 제작 과제의 상세 안내.</span></p>
       </a>
+    </div>
+
+    <h3><span lang="en">Shared</span><span lang="ko">공통</span></h3>
+    <div class="cards">
       <a class="card" href="ideas.html">
         <h3><span lang="en">Ideas</span><span lang="ko">아이디어</span></h3>
         <p><span lang="en">Essays and content modules collecting a few of the many fascinating concepts attached to Time.</span><span lang="ko">시간에 얽힌 수많은 매혹적인 개념 가운데 일부를 모은 에세이와 자료 모듈.</span></p>
@@ -104,9 +156,11 @@
   </section>
 
   <section id="weekly">
-    <h2><span lang="en">Weekly Syllabus</span><span lang="ko">주차별 실러버스</span></h2>
-    <p lang="en">The full 14-week schedule — with weekly themes, in-class activities, assignments, readings, discussion questions and downloadable slide decks — lives on the <a href="syllabus.html">02025 Syllabus</a> page. Assignment details are collected separately on the <a href="assignments.html">02025 Assignments</a> page.</p>
-    <p lang="ko">주차별 주제, 수업 중 활동, 과제, 읽기 자료, 토론 질문, 내려받을 수 있는 강의 슬라이드를 포함한 14주 전체 일정은 <a href="syllabus.html">02025 실러버스</a> 페이지에 있습니다. 과제의 상세 내용은 <a href="assignments.html">02025 과제</a> 페이지에 따로 정리되어 있습니다.</p>
+    <h2><span lang="en">The Two Schedules</span><span lang="ko">두 개의 일정</span></h2>
+    <p lang="en">The workshop's sixteen weeks — themes, in-class work, key questions and the checkpoint due before the following week — are on the <a href="workshop-syllabus.html">Workshop Syllabus</a> page, with the briefs on <a href="workshop-assignments.html">Workshop Assignments</a>.</p>
+    <p lang="ko">워크숍의 16주 일정 — 주제 모듈, 수업 중 실습, 핵심 질문, 다음 주까지의 체크포인트 — 은 <a href="workshop-syllabus.html">워크숍 실러버스</a> 페이지에, 과제 상세는 <a href="workshop-assignments.html">워크숍 과제</a> 페이지에 있습니다.</p>
+    <p lang="en">The Time course's own 14-week schedule — with readings, discussion questions and downloadable slide decks — is on the <a href="syllabus.html">Syllabus</a> page, and its production assignments on the <a href="assignments.html">Assignments</a> page. The workshop links back into both, week by week.</p>
+    <p lang="ko">시간 수업의 14주 일정 — 읽기 자료, 토론 질문, 내려받을 수 있는 강의 슬라이드 — 은 <a href="syllabus.html">실러버스</a> 페이지에, 제작 과제는 <a href="assignments.html">과제</a> 페이지에 있습니다. 워크숍은 매주 이 두 페이지로 되돌아 링크됩니다.</p>
 
     <figure>
       <img src="assets/2023/09/2022-Show-Install.jpeg" alt="A collection of student-built timepieces installed together on a wall">

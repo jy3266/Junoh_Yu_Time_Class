@@ -52,15 +52,48 @@
       });
     }
 
-    /* mark active nav link */
+    /* mark active nav link — and the group tab it sits under */
     var here = location.pathname.split('/').pop() || 'index.html';
     var links = document.querySelectorAll('.mainnav a');
     for (var j = 0; j < links.length; j++) {
-      if (links[j].getAttribute('href') === here) links[j].setAttribute('aria-current', 'page');
+      if (links[j].getAttribute('href') !== here) continue;
+      links[j].setAttribute('aria-current', 'page');
+      var group = links[j].closest ? links[j].closest('.navgroup') : null;
+      if (group) group.classList.add('is-current');
     }
 
+    initNavGroups();
     initLightbox();
   });
+
+  /* ---- nav groups ----
+     The two course tabs are buttons with a submenu. CSS already opens the
+     submenu on hover and focus-within; this handles tap and click, where
+     neither fires — and closes the menu again on Escape or an outside click. */
+  function initNavGroups() {
+    var btns = [].slice.call(document.querySelectorAll('.navgroup-btn'));
+    if (!btns.length) return;
+
+    function closeAll(except) {
+      for (var i = 0; i < btns.length; i++) {
+        if (btns[i] !== except) btns[i].setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].addEventListener('click', function (e) {
+        e.stopPropagation();
+        var open = this.getAttribute('aria-expanded') === 'true';
+        closeAll(this);
+        this.setAttribute('aria-expanded', open ? 'false' : 'true');
+      });
+    }
+
+    document.addEventListener('click', function () { closeAll(null); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' || e.key === 'Esc') closeAll(null);
+    });
+  }
 
   /* ---- gallery lightbox ----
      Thumbnails are cropped by .gallery-grid img; clicking one shows the whole
