@@ -1,13 +1,15 @@
 # Time — Course Site (Korean / English)
 
-A bilingual (한국어 / English) static course website. It carries two related courses:
+A bilingual (한국어 / English) static course website. It carries three related courses:
 
 - **언리얼 기반 실감 콘텐츠 제작 워크숍** (Unreal Immersive Content Workshop) — the current course. Time as raw
   material, run through AI collaboration tools, Arduino and Fusion 360, TouchDesigner and MadMapper, and Unreal Engine.
+- **디지털 조형 실습** (Digital Form Studio) — time as raw material again, run down a different pipeline: AI collaboration,
+  Arduino and sensors, Shapr3D and Fusion 360 for kinetic structures, TouchDesigner and MadMapper for real-time media.
 - **Time** — the production course the workshop was built on. Its syllabus, assignments, ideas and resources stay here,
   and the workshop links back into them week by week.
 
-The main nav splits into those two tabs, with Ideas, Resources and Gallery shared between them.
+The main nav splits into those three tabs, with Ideas, Resources and Gallery shared between them.
 
 This copy exists as a working template: the layout and navigation are the scaffold, and the content is in place so that
 each section can be swapped for your own material.
@@ -29,10 +31,13 @@ A light/dark theme toggle works the same way, via `data-theme`.
 
 | File | Section |
 | --- | --- |
-| `index.html` | Home — the workshop, the Time course behind it, and the section index |
+| `index.html` | Home — the workshop, the studio, the Time course behind them, and the section index |
 | `workshop-syllabus.html` | Workshop syllabus — three acts, 16 weeks, grading, studio policy, tool setup |
 | `workshop-assignments.html` | Workshop briefs — prototypes, *Time Machine* midterm, *Immersive Time* final |
 | `workshop-references.html` | 23 reference works, each with its point of contact with the course |
+| `studio-syllabus.html` | Digital Form Studio syllabus — three acts, 16 weeks, competency levels, grading, tools |
+| `studio-assignments.html` | Studio briefs — prototypes, *Time Machine* midterm, *Time or HOME* final |
+| `studio-references.html` | 28 reference works, keyed to the weeks that need them |
 | `syllabus.html` | Time syllabus — all 14 weeks, readings, slide decks, grading |
 | `assignments.html` | Time assignments — theme (*Complications*), deliverables, per-assignment briefs |
 | `ideas.html` | Index of the six Ideas sections |
