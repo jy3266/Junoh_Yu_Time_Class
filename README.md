@@ -2,14 +2,17 @@
 
 A bilingual (한국어 / English) static course website. It carries three related courses:
 
-- **언리얼 기반 실감 콘텐츠 제작 워크숍** (Unreal Immersive Content Workshop) — the current course. Time as raw
+- **Time** — the course at the root of the site, and the ground the other two are built on. A production course about
+  the deep mysteries and the hands-on craft of timekeeping; its syllabus, assignments, ideas and resources live here.
+- **언리얼 기반 실감 콘텐츠 제작 워크숍** (Unreal Immersive Content Workshop) — time as raw
   material, run through AI collaboration tools, Arduino and Fusion 360, TouchDesigner and MadMapper, and Unreal Engine.
 - **디지털 조형 실습** (Digital Form Studio) — time as raw material again, run down a different pipeline: AI collaboration,
   Arduino and sensors, Shapr3D and Fusion 360 for kinetic structures, TouchDesigner and MadMapper for real-time media.
-- **Time** — the production course the workshop was built on. Its syllabus, assignments, ideas and resources stay here,
-  and the workshop links back into them week by week.
 
-The main nav splits into those three tabs, with Ideas, Resources and Gallery shared between them.
+Both studio courses link back into the Time weeks week by week.
+
+The main nav is four tabs — **시간 (Time), 아이디어 (Ideas), 자료실 (Resources), 갤러리 (Gallery)**. The Time tab opens a
+single submenu grouped into three sections: the Time course itself, the Unreal workshop, and the Digital Form Studio.
 
 This copy exists as a working template: the layout and navigation are the scaffold, and the content is in place so that
 each section can be swapped for your own material.
@@ -31,7 +34,9 @@ A light/dark theme toggle works the same way, via `data-theme`.
 
 | File | Section |
 | --- | --- |
-| `index.html` | Home — the workshop, the studio, the Time course behind them, and the section index |
+| `index.html` | Home — the Time course: overview, learning objectives, page index, and the two studio courses built on it |
+| `workshop.html` | Unreal workshop overview — the pipeline, the two projects, and where to start |
+| `studio.html` | Digital Form Studio overview — the pipeline, the two projects, and where to start |
 | `workshop-syllabus.html` | Workshop syllabus — three acts, 16 weeks, grading, studio policy, tool setup |
 | `workshop-assignments.html` | Workshop briefs — prototypes, *Time Machine* midterm, *Immersive Time* final |
 | `workshop-references.html` | 23 reference works, each with its point of contact with the course |

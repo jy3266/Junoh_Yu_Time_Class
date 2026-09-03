@@ -67,7 +67,7 @@
   });
 
   /* ---- nav groups ----
-     The two course tabs are buttons with a submenu. CSS already opens the
+     The Time tab is a button with a submenu. CSS already opens the
      submenu on hover and focus-within; this handles tap and click, where
      neither fires — and closes the menu again on Escape or an outside click. */
   function initNavGroups() {

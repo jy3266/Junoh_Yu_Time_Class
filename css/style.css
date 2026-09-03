@@ -61,7 +61,7 @@ html[data-lang="ko"] [lang="en"]{display:none !important}
 .mainnav a:hover{color:var(--accent)}
 .mainnav a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
 
-/* Nav groups — the two course tabs each open a submenu.
+/* Nav group — the Time tab opens one submenu, grouped by course.
    Hover and focus open it in CSS; the button's aria-expanded is what
    site.js toggles so touch and keyboard get the same menu. */
 .mainnav li{position:relative}
@@ -73,7 +73,7 @@ html[data-lang="ko"] [lang="en"]{display:none !important}
   transform:rotate(45deg);opacity:.55}
 .navgroup-btn:hover{color:var(--accent)}
 .navgroup.is-current > .navgroup-btn{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
-.submenu{position:absolute;left:0;top:100%;z-index:60;display:none;min-width:12rem;
+.submenu{position:absolute;left:0;top:100%;z-index:60;display:none;min-width:13rem;max-width:22rem;
   margin:.5rem 0 0;padding:.4rem 0;list-style:none;background:var(--surface);
   border:1px solid var(--border);border-radius:8px;box-shadow:var(--shadow)}
 .navgroup:hover > .submenu,
@@ -83,12 +83,17 @@ html[data-lang="ko"] [lang="en"]{display:none !important}
 .submenu a{display:block;padding:.3rem 1rem;border-bottom:0;white-space:nowrap}
 .submenu a:hover{background:var(--accent-soft);color:var(--accent)}
 .submenu a[aria-current="page"]{color:var(--ink);font-weight:600}
+.submenu-head{font-family:var(--mono);font-size:.66rem;letter-spacing:.11em;text-transform:uppercase;
+  color:var(--ink-faint);padding:.6rem 1rem .3rem;margin:.4rem 0 0;
+  border-top:1px solid var(--border);white-space:normal;line-height:1.35}
+.submenu > .submenu-head:first-child{border-top:0;margin-top:0;padding-top:.15rem}
 @media (max-width:46rem){
   .navgroup{flex-basis:100%}
   .navgroup-btn::after{display:none}
   .submenu{position:static;display:block;min-width:0;margin:0;padding:.1rem 0 0;
     border:0;border-radius:0;background:transparent;box-shadow:none}
   .submenu a{padding:.1rem 0 .1rem .9rem}
+  .submenu-head{padding:.5rem 0 .2rem;margin-top:.3rem}
   .submenu a:hover{background:transparent}
 }
 
@@ -193,6 +198,7 @@ th{font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;text-transform:u
 html[data-lang="ko"] :is(.week dt,.toc h2){
   font-family:var(--sans);letter-spacing:0;text-transform:none;font-size:.76rem}
 html[data-lang="ko"] .filelink{font-family:var(--sans);letter-spacing:0}
+html[data-lang="ko"] .submenu-head{font-family:var(--sans);letter-spacing:0;text-transform:none;font-size:.72rem}
 
 /* ---- Footer ---- */
 footer{border-top:1px solid var(--border);background:var(--surface);padding:2.5rem 0;margin-top:4rem}
